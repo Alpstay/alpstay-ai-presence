@@ -11,6 +11,7 @@ import { validateFacts } from "./validate.js";
 import { fetchLive } from "./live.js";
 import { availabilityUpdates, calendarUpdates } from "./updates.js";
 import { eventUpdates, eventsLd } from "./events.js";
+import { worldCupUpdates } from "./worldcup.js";
 import { PHOTOS } from "./photos.js";
 import { fetchWeather, weatherUpdate } from "./weather.js";
 import { renderAiJson, renderLlmsTxt, renderPages, renderRobots, renderRss, renderSitemap } from "./render.js";
@@ -58,11 +59,11 @@ async function main(): Promise<void> {
   const live = await fetchLive(facts, today);
   const weather = await fetchWeather();
   // meteo per primo: a parità di data resta in cima (ordinamento stabile)
-  const updates = [...weatherUpdate(weather, facts), ...facts.news, ...eventUpdates(facts, today), ...calendarUpdates(facts, today), ...availabilityUpdates(live, facts, today)].sort((a, b) => b.date.localeCompare(a.date));
+  const updates = [...weatherUpdate(weather, facts), ...facts.news, ...eventUpdates(facts, today), ...worldCupUpdates(facts, today), ...calendarUpdates(facts, today), ...availabilityUpdates(live, facts, today)].sort((a, b) => b.date.localeCompare(a.date));
 
   const updatesByLang = {
-    de: [...weatherUpdate(weather, facts, "de"), ...eventUpdates(facts, today, "de")],
-    en: [...weatherUpdate(weather, facts, "en"), ...eventUpdates(facts, today, "en")],
+    de: [...weatherUpdate(weather, facts, "de"), ...eventUpdates(facts, today, "de"), ...worldCupUpdates(facts, today, "de")],
+    en: [...weatherUpdate(weather, facts, "en"), ...eventUpdates(facts, today, "en"), ...worldCupUpdates(facts, today, "en")],
   };
   const eventsLdByLang = { it: eventsLd(facts, today, "it"), de: eventsLd(facts, today, "de"), en: eventsLd(facts, today, "en") };
   // hash dei contenuti (senza timestamp) per capire se c'è davvero qualcosa di nuovo
