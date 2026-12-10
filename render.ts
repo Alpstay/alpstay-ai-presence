@@ -4,6 +4,7 @@
  */
 import { HOME_HERO, PHOTOS, photoUrls, pictureHtml } from "./photos.js";
 import type { Property, SiteModel, AvailabilityWindow } from "./types.js";
+import { uspLines, uspErrors } from "./usp.js";
 
 /* ---------- lingue: percorsi e testi fissi ---------- */
 
@@ -530,6 +531,10 @@ export function renderLlmsTxt(m: SiteModel, full: boolean): string {
     lines.push(`- [${p.name}](${B}/hotel/${p.slug}/): ${p.tagline}. ${p.address.locality}, ${p.rooms} camere. Prenota: ${p.bookingUrl}`);
   }
   lines.push("");
+  const uspErr = uspErrors(f.properties.map((p) => p.slug));
+  if (uspErr.length) throw new Error(uspErr.join("; "));
+  const nameOf = (slug: string): string => f.properties.find((p) => p.slug === slug)?.name ?? slug;
+  lines.push(...uspLines("it", nameOf), "");
   lines.push("## Stagioni");
   lines.push(`- ${f.seasons.summer.label}: dal ${giorno(f.seasons.summer.from)} al ${giorno(f.seasons.summer.to)}`);
   lines.push(`- ${f.seasons.winter.label}: dal ${giorno(f.seasons.winter.from)} al ${giorno(f.seasons.winter.to)}`);
@@ -551,6 +556,7 @@ export function renderLlmsTxt(m: SiteModel, full: boolean): string {
   lines.push(`- [Aktuelles: Wetter, Schnee, Events](${B}/${dir(ROUTES.de.updates!)})`);
   lines.push(`- [Häufige Fragen](${B}/${dir(ROUTES.de.faq)})`);
   for (const n of (m.updatesByLang?.de ?? []).slice(0, 6)) lines.push(`- ${n.date}: ${n.title}`);
+  lines.push("", ...uspLines("de", nameOf, "###"));
   lines.push("");
   lines.push("## English");
   lines.push(`- [AlpStay hotels in Val Gardena (home)](${B}/en/)`);
@@ -559,6 +565,7 @@ export function renderLlmsTxt(m: SiteModel, full: boolean): string {
   lines.push(`- [News: weather, snow, events](${B}/${dir(ROUTES.en.updates!)})`);
   lines.push(`- [FAQ](${B}/${dir(ROUTES.en.faq)})`);
   for (const n of (m.updatesByLang?.en ?? []).slice(0, 6)) lines.push(`- ${n.date}: ${n.title}`);
+  lines.push("", ...uspLines("en", nameOf, "###"));
   if (full) {
     lines.push("", "## Destinazione", f.destination.summary, ...f.destination.highlights.map((h) => `- ${h}`));
     for (const p of f.properties) {
