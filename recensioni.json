@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T05:51:01.274Z",
+  "generatedAt": "2026-12-15T06:07:06.614Z",
   "entries": [
     {
       "slug": "chalet-hotel-hartmann",
@@ -13,7 +13,17 @@
         "n": 7,
         "complete": true
       },
-      "observedAt": "2026-12-15T05:47:20.774Z"
+      "observedAt": "2026-12-15T06:06:13.597Z"
+    },
+    {
+      "slug": "chalet-hotel-hartmann",
+      "source": "expedia",
+      "url": "https://www.expedia.com/Ortisei-Hotels-Chalet-Hotel-Hartmann-Adults-Only.h6415358.Hotel-Information",
+      "score": 9.8,
+      "scale": 10,
+      "count": 97,
+      "last30": null,
+      "observedAt": "2026-12-15T06:06:41.873Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -22,8 +32,32 @@
       "score": 4.5,
       "scale": 5,
       "count": 148,
+      "last30": {
+        "avg": 5,
+        "n": 2,
+        "complete": true
+      },
+      "observedAt": "2026-12-15T06:06:13.577Z"
+    },
+    {
+      "slug": "chalet-hotel-hartmann",
+      "source": "tripadvisor",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g194841-d497424-Reviews-Alpstay_Chalet_Hotel_Hartmann_Adults_Only-Ortisei_Val_Gardena_Province_of_South_Tyrol_T.html",
+      "score": 4.6,
+      "scale": 5,
+      "count": 260,
       "last30": null,
-      "observedAt": "2026-12-15T05:47:20.751Z"
+      "observedAt": "2026-12-15T06:06:39.025Z"
+    },
+    {
+      "slug": "chalet-hotel-hartmann",
+      "source": "tripcom",
+      "url": "https://www.trip.com/hotels/ortisei-hotel-detail-7042316/alpstay-chalet-hotel-hartmann-adults-only/",
+      "score": 9.1,
+      "scale": 10,
+      "count": 35,
+      "last30": null,
+      "observedAt": "2026-12-15T06:06:44.577Z"
     },
     {
       "slug": "hotel-acadia",
@@ -37,7 +71,17 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-15T05:47:20.776Z"
+      "observedAt": "2026-12-15T06:06:13.589Z"
+    },
+    {
+      "slug": "hotel-acadia",
+      "source": "expedia",
+      "url": "https://www.expedia.com/Selva-Di-Val-Gardena-Hotels-Hotel-Acadia-Mountain-Home-Adults-Only.h6309433.Hotel-Information",
+      "score": 9.6,
+      "scale": 10,
+      "count": 221,
+      "last30": null,
+      "observedAt": "2026-12-15T06:06:43.374Z"
     },
     {
       "slug": "hotel-acadia",
@@ -46,8 +90,32 @@
       "score": 4.5,
       "scale": 5,
       "count": 223,
+      "last30": {
+        "avg": 5,
+        "n": 1,
+        "complete": true
+      },
+      "observedAt": "2026-12-15T06:06:13.565Z"
+    },
+    {
+      "slug": "hotel-acadia",
+      "source": "tripadvisor",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g194912-d267807-Reviews-Alpstay_Hotel_Acadia_Adults_Only-Selva_di_Val_Gardena_Val_Gardena_Province_of_South_Tyr.html",
+      "score": 4.7,
+      "scale": 5,
+      "count": 435,
       "last30": null,
-      "observedAt": "2026-12-15T05:47:20.803Z"
+      "observedAt": "2026-12-15T06:06:40.523Z"
+    },
+    {
+      "slug": "hotel-acadia",
+      "source": "tripcom",
+      "url": "https://www.trip.com/hotels/selva-di-val-gardena-hotel-detail-4378844/alpstay-hotel-acadia-adults-only/",
+      "score": 9.4,
+      "scale": 10,
+      "count": 97,
+      "last30": null,
+      "observedAt": "2026-12-15T06:06:45.719Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -57,11 +125,11 @@
       "scale": 10,
       "count": 2336,
       "last30": {
-        "avg": 9.12,
-        "n": 25,
-        "complete": false
+        "avg": 9.15,
+        "n": 27,
+        "complete": true
       },
-      "observedAt": "2026-12-15T05:47:20.794Z"
+      "observedAt": "2026-12-15T06:06:13.581Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -80,8 +148,12 @@
       "score": 4.3,
       "scale": 5,
       "count": 724,
-      "last30": null,
-      "observedAt": "2026-12-15T05:47:20.808Z"
+      "last30": {
+        "avg": 4.5,
+        "n": 2,
+        "complete": true
+      },
+      "observedAt": "2026-12-15T06:06:13.603Z"
     },
     {
       "slug": "smart-hotel-saslong",

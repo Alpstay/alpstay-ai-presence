@@ -146,7 +146,7 @@ function parseScrape(s: ScrapeResult): { source: ReviewSource; slug: string; sco
   if (/trip\.com/.test(s.url)) {
     const slug = slugBy("tripcom", (x) => s.url.includes(`hotel-detail-${x.id}/`));
     // Trip.com mostra il punteggio /10 come "9.2" o, nel testo estratto, "92" seguito dal giudizio
-    m = /\n(\d{1,2}(?:\.\d)?)\n+\s*(?:Exceptional|Excellent|Superb|Great|Very good|Good|Fine|Okay|Average)\s*\n+\s*All ([\d,]+) reviews/.exec(md);
+    m = /\n(\d{1,2}(?:\.\d)?)\n+\s*[A-Z][A-Za-z ]{1,20}\s*\n+\s*All ([\d,]+) reviews/.exec(md);
     if (!slug || !m) return null;
     let score = num(m[1]);
     if (!m[1]!.includes(".") && score > 10) score = score / 10;
@@ -172,8 +172,10 @@ function main(): void {
   };
 
   // recensioni singole (per la media 30 giorni), raggruppate per casa
-  const bookingRev = new Map<string, { items: { t: number; score: number }[]; obs: number; exhausted: boolean }>();
-  const googleRev = new Map<string, { items: { t: number; score: number }[]; obs: number; exhausted: boolean }>();
+  // le recensioni sono indicizzate per id: la stessa recensione letta due volte conta una volta sola
+  type Bag = { items: Map<string, { t: number; score: number }>; obs: number; exhausted: boolean };
+  const bookingRev = new Map<string, Bag>();
+  const googleRev = new Map<string, Bag>();
 
   for (const c of alex) {
     const d = c.data;
@@ -183,8 +185,9 @@ function main(): void {
     } else if (c.provider === "booking-com" && c.capability === "hotels/reviews" && c.options.sort === "NEWEST_FIRST" && !c.options.text) {
       const slug = slugBy("booking", (x) => x.hotelId === d.hotel_id);
       if (!slug || !Array.isArray(d.reviews)) continue;
-      const g = bookingRev.get(slug) ?? { items: [], obs: Number(d.observed_at_ms), exhausted: false };
-      for (const r of d.reviews as Json[]) g.items.push({ t: Number(r.reviewed_at_ms), score: Number(r.score) });
+      const g = bookingRev.get(slug) ?? { items: new Map(), obs: 0, exhausted: false };
+      g.obs = Math.max(g.obs, Number(d.observed_at_ms));
+      for (const r of d.reviews as Json[]) g.items.set(String(r.review_id), { t: Number(r.reviewed_at_ms), score: Number(r.score) });
       if (d.next_skip === null) g.exhausted = true;
       bookingRev.set(slug, g);
     } else if (c.provider === "firecrawl-maps" && c.capability === "businesses/search" && Array.isArray(d.results)) {
@@ -195,14 +198,15 @@ function main(): void {
     } else if (c.provider === "firecrawl-maps" && c.capability === "businesses/reviews" && String(c.options.sort ?? "newest").startsWith("newest")) {
       const slug = slugBy("google", (x) => x.featureId === c.options.feature_id);
       if (!slug || !Array.isArray(d.reviews)) continue;
-      const g = googleRev.get(slug) ?? { items: [], obs: Number(d.observed_at_ms ?? Date.now()), exhausted: false };
-      for (const r of d.reviews as Json[]) g.items.push({ t: Number(r.published_at_ms), score: Number(r.rating) });
+      const g = googleRev.get(slug) ?? { items: new Map(), obs: 0, exhausted: false };
+      g.obs = Math.max(g.obs, Number(d.observed_at_ms ?? Date.now()));
+      for (const r of d.reviews as Json[]) g.items.set(String(r.review_id), { t: Number(r.published_at_ms), score: Number(r.rating) });
       if (d.has_more === false) g.exhausted = true;
       googleRev.set(slug, g);
     }
   }
-  for (const [slug, g] of bookingRev) { const e = fresh.get(key(slug, "booking")); if (e) e.last30 = last30(g.items, g.obs, g.exhausted); }
-  for (const [slug, g] of googleRev) { const e = fresh.get(key(slug, "google")); if (e) e.last30 = last30(g.items, g.obs, g.exhausted); }
+  for (const [slug, g] of bookingRev) { const e = fresh.get(key(slug, "booking")); if (e) e.last30 = last30([...g.items.values()], g.obs, g.exhausted); }
+  for (const [slug, g] of googleRev) { const e = fresh.get(key(slug, "google")); if (e) e.last30 = last30([...g.items.values()], g.obs, g.exhausted); }
 
   for (const s of scrapes) {
     const r = parseScrape(s);

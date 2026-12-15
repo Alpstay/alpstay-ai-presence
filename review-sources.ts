@@ -8,6 +8,8 @@
  *   Parcines) sono di un'altra azienda con lo stesso nome.
  * - TrustYou: non ha una pagina pubblica del punteggio; serve l'accesso al conto TrustYou dell'hotel.
  * - Hotels.com, Orbitz e altri marchi Expedia mostrano le stesse recensioni di Expedia (un solo dato).
+ * - Agoda: quasi solo recensioni importate da Booking (proprie: 41 Saslong, 2 Hartmann, 0 Acadia al 15/12/2026),
+ *   senza un punteggio complessivo proprio: sarebbe un doppione di Booking.
  * - Kayak, Trivago, Skyscanner sono comparatori: ripubblicano punteggi di altri portali.
  */
 
