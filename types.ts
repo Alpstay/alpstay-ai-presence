@@ -151,4 +151,6 @@ export interface SiteModel {
   updatesByLang?: Partial<Record<"de" | "en", NewsItem[]>>;
   /** dati strutturati schema.org Event per lingua */
   eventsLdByLang?: Partial<Record<Lang, object[]>>;
+  /** recensioni pubbliche dei portali (reviews.ts), già filtrate per età */
+  reviews?: import("./reviews.js").ReviewEntry[];
 }

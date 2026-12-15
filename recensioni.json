@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-12-15T05:51:01.274Z",
+  "entries": [
+    {
+      "slug": "chalet-hotel-hartmann",
+      "source": "booking",
+      "url": "https://www.booking.com/hotel/it/hartmann.html",
+      "score": 9.4,
+      "scale": 10,
+      "count": 676,
+      "last30": {
+        "avg": 9.71,
+        "n": 7,
+        "complete": true
+      },
+      "observedAt": "2026-12-15T05:47:20.774Z"
+    },
+    {
+      "slug": "chalet-hotel-hartmann",
+      "source": "google",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJCap40AMTeEcRwhsC_vvhzlg",
+      "score": 4.5,
+      "scale": 5,
+      "count": 148,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:20.751Z"
+    },
+    {
+      "slug": "hotel-acadia",
+      "source": "booking",
+      "url": "https://www.booking.com/hotel/it/acadia.html",
+      "score": 9.3,
+      "scale": 10,
+      "count": 660,
+      "last30": {
+        "avg": 10,
+        "n": 2,
+        "complete": true
+      },
+      "observedAt": "2026-12-15T05:47:20.776Z"
+    },
+    {
+      "slug": "hotel-acadia",
+      "source": "google",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJsxK0euUUeEcRWujQg-9y48Y",
+      "score": 4.5,
+      "scale": 5,
+      "count": 223,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:20.803Z"
+    },
+    {
+      "slug": "smart-hotel-saslong",
+      "source": "booking",
+      "url": "https://www.booking.com/hotel/it/smart-saslong.html",
+      "score": 8.7,
+      "scale": 10,
+      "count": 2336,
+      "last30": {
+        "avg": 9.12,
+        "n": 25,
+        "complete": false
+      },
+      "observedAt": "2026-12-15T05:47:20.794Z"
+    },
+    {
+      "slug": "smart-hotel-saslong",
+      "source": "expedia",
+      "url": "https://www.expedia.com/Santa-Cristina-Val-Gardena-Hotels-Smart-Hotel-Saslong.h4603543.Hotel-Information",
+      "score": 8.8,
+      "scale": 10,
+      "count": 320,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:50.088Z"
+    },
+    {
+      "slug": "smart-hotel-saslong",
+      "source": "google",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJuUm8P28TeEcRrXF1xm6R0Yc",
+      "score": 4.3,
+      "scale": 5,
+      "count": 724,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:20.808Z"
+    },
+    {
+      "slug": "smart-hotel-saslong",
+      "source": "tripadvisor",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g194904-d1740585-Reviews-Alpstay_Smart_Hotel_Saslong-Santa_Cristina_Valgardena_Val_Gardena_Province_of_South_Ty.html",
+      "score": 4.1,
+      "scale": 5,
+      "count": 319,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:48.737Z"
+    },
+    {
+      "slug": "smart-hotel-saslong",
+      "source": "tripcom",
+      "url": "https://www.trip.com/hotels/santa-cristina-in-val-gardena-hotel-detail-4227648/alpstay-smart-hotel-saslong/",
+      "score": 9.2,
+      "scale": 10,
+      "count": 120,
+      "last30": null,
+      "observedAt": "2026-12-15T05:47:51.439Z"
+    }
+  ]
+}

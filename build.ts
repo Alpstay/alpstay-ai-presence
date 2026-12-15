@@ -14,6 +14,7 @@ import { eventUpdates, eventsLd } from "./events.js";
 import { worldCupUpdates } from "./worldcup.js";
 import { PHOTOS } from "./photos.js";
 import { fetchWeather, weatherUpdate } from "./weather.js";
+import { loadReviews, reviewUpdates } from "./reviews.js";
 import { renderAiJson, renderLlmsTxt, renderPages, renderRobots, renderRss, renderSitemap } from "./render.js";
 import { pingIndexNow } from "./indexnow.js";
 import { localize, type Translation } from "./i18n.js";
@@ -58,12 +59,13 @@ async function main(): Promise<void> {
 
   const live = await fetchLive(facts, today);
   const weather = await fetchWeather();
+  const reviews = await loadReviews(ROOT, today);
   // meteo per primo: a parità di data resta in cima (ordinamento stabile)
-  const updates = [...weatherUpdate(weather, facts), ...facts.news, ...eventUpdates(facts, today), ...worldCupUpdates(facts, today), ...calendarUpdates(facts, today), ...availabilityUpdates(live, facts, today)].sort((a, b) => b.date.localeCompare(a.date));
+  const updates = [...weatherUpdate(weather, facts), ...facts.news, ...eventUpdates(facts, today), ...worldCupUpdates(facts, today), ...calendarUpdates(facts, today), ...availabilityUpdates(live, facts, today), ...reviewUpdates(reviews, facts)].sort((a, b) => b.date.localeCompare(a.date));
 
   const updatesByLang = {
-    de: [...weatherUpdate(weather, facts, "de"), ...eventUpdates(facts, today, "de"), ...worldCupUpdates(facts, today, "de")],
-    en: [...weatherUpdate(weather, facts, "en"), ...eventUpdates(facts, today, "en"), ...worldCupUpdates(facts, today, "en")],
+    de: [...weatherUpdate(weather, facts, "de"), ...eventUpdates(facts, today, "de"), ...worldCupUpdates(facts, today, "de"), ...reviewUpdates(reviews, facts, "de")],
+    en: [...weatherUpdate(weather, facts, "en"), ...eventUpdates(facts, today, "en"), ...worldCupUpdates(facts, today, "en"), ...reviewUpdates(reviews, facts, "en")],
   };
   const eventsLdByLang = { it: eventsLd(facts, today, "it"), de: eventsLd(facts, today, "de"), en: eventsLd(facts, today, "en") };
   // hash dei contenuti (senza timestamp) per capire se c'è davvero qualcosa di nuovo
@@ -72,7 +74,7 @@ async function main(): Promise<void> {
     .digest("hex")
     .slice(0, 16);
 
-  const model: SiteModel = { facts, live, builtAt: today.toISOString(), contentHash, updates, updatesByLang, eventsLdByLang };
+  const model: SiteModel = { facts, live, builtAt: today.toISOString(), contentHash, updates, updatesByLang, eventsLdByLang, reviews };
 
   await rm(DIST, { recursive: true, force: true });
   const pages = [...renderPages(model, "it"), ...renderPages({ ...model, facts: factsDe }, "de"), ...renderPages({ ...model, facts: factsEn }, "en")];
