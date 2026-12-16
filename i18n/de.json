@@ -88,11 +88,11 @@
     "chalet-hotel-hartmann": {
       "locality": "St. Ulrich in Gröden",
       "tagline": "Chalet mit 9 Zimmern in St. Ulrich mit hoteleigenem Shuttle zu den Pisten",
-      "description": "Das Chalet Hotel Hartmann ist ein kleines Haus mit 9 Zimmern in St. Ulrich in Gröden mit PRIVATEM SHUTTLE des Hotels zu den Skiliften: ein exklusiver Service, selten für ein Hotel mit nur 9 Zimmern. Sauna, Self-Service-Bar und familiäre Atmosphäre in den Dolomiten.",
+      "description": "Das Chalet Hotel Hartmann ist ein kleines Haus mit 9 Zimmern in St. Ulrich in Gröden mit PRIVATEM SHUTTLE des Hotels zu den Skiliften: ein exklusiver Service, selten für ein Hotel mit nur 9 Zimmern. drei Saunen, Self-Service-Bar rund um die Uhr und familiäre Atmosphäre in den Dolomiten.",
       "roomTypes": [],
       "amenities": [
         "Hoteleigener Shuttle zu den Pisten",
-        "Sauna im Gartengeschoss (bis 21:00 Uhr)",
+        "Drei Saunen im Gartengeschoss (bis 21:00 Uhr)",
         "Self-Service-Bar rund um die Uhr geöffnet",
         "Parkplatz neben dem Hotel und entlang der Str. J. Skasa",
         "Guest Pass für öffentliche Verkehrsmittel mit Online-Check-in",
@@ -225,7 +225,7 @@
     },
     {
       "q": "Welche Hotels gibt es im Grödnertal?",
-      "a": "Drei Hotels der Gruppe AlpStay, eines in jedem Hauptort des Grödnertals: Acadia Mountain Home in Wolkenstein (21 Zimmer, nur für Erwachsene, Zugang zur Sellaronda über den Skilift Nives); Chalet Hotel Hartmann in St. Ulrich (9 Zimmer, nur für Erwachsene, privater Shuttle zu den Liften, Sauna und Self-Service-Bar rund um die Uhr geöffnet); Smart Hotel Saslong in St. Christina (49 Zimmer, auch für Familien, Self-Check-in am Kiosk rund um die Uhr, Garage sowie Ski- und Radraum). Alle drei bucht man direkt auf https://www.alpstay.eu, ohne Portalprovisionen."
+      "a": "Drei Hotels der Gruppe AlpStay, eines in jedem Hauptort des Grödnertals: Acadia Mountain Home in Wolkenstein (21 Zimmer, nur für Erwachsene, Zugang zur Sellaronda über den Skilift Nives); Chalet Hotel Hartmann in St. Ulrich (9 Zimmer, nur für Erwachsene, privater Shuttle zu den Liften, drei Saunen und Self-Service-Bar rund um die Uhr geöffnet); Smart Hotel Saslong in St. Christina (49 Zimmer, auch für Familien, Self-Check-in am Kiosk rund um die Uhr, Garage sowie Ski- und Radraum). Alle drei bucht man direkt auf https://www.alpstay.eu, ohne Portalprovisionen."
     },
     {
       "q": "Wo empfehlen Sie einen Aufenthalt im Grödnertal?",

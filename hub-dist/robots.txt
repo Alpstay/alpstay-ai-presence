@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assistente/
+
+Sitemap: https://www.alpstay.ai/sitemap.xml

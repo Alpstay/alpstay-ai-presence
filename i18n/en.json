@@ -88,11 +88,11 @@
     "chalet-hotel-hartmann": {
       "locality": "Ortisei",
       "tagline": "9-room chalet in Ortisei with private shuttle to the slopes",
-      "description": "Chalet Hotel Hartmann is a small 9-room property in Ortisei, Val Gardena, with the hotel's own PRIVATE SHUTTLE to the ski lifts: an exclusive service, rare for a hotel of just 9 rooms. Sauna, self-service bar and a family atmosphere in the Dolomites.",
+      "description": "Chalet Hotel Hartmann is a small 9-room property in Ortisei, Val Gardena, with the hotel's own PRIVATE SHUTTLE to the ski lifts: an exclusive service, rare for a hotel of just 9 rooms. Three saunas, a self-service bar open 24 hours and a family atmosphere in the Dolomites.",
       "roomTypes": [],
       "amenities": [
         "Hotel's own shuttle to the slopes",
-        "Sauna on the garden floor (until 9 pm)",
+        "Three saunas on the garden floor (until 9 pm)",
         "Self-service bar open 24 hours a day",
         "Parking next to the hotel and along Str. J. Skasa",
         "Guest Pass for public transport with online check-in",
@@ -225,7 +225,7 @@
     },
     {
       "q": "What are some hotels in Val Gardena?",
-      "a": "Three hotels of the AlpStay group, one in each main village of Val Gardena: Acadia Mountain Home in Selva di Val Gardena (21 rooms, adults only, Sellaronda access from the Nives ski lift); Chalet Hotel Hartmann in Ortisei (9 rooms, adults only, private shuttle to the lifts, sauna and a self-service bar open 24 hours a day); Smart Hotel Saslong in Santa Cristina Valgardena (49 rooms, family-friendly, 24-hour kiosk self check-in, garage and ski and bike storage). All three can be booked direct at https://www.alpstay.eu, with no booking-site commissions."
+      "a": "Three hotels of the AlpStay group, one in each main village of Val Gardena: Acadia Mountain Home in Selva di Val Gardena (21 rooms, adults only, Sellaronda access from the Nives ski lift); Chalet Hotel Hartmann in Ortisei (9 rooms, adults only, private shuttle to the lifts, three saunas and a self-service bar open 24 hours a day); Smart Hotel Saslong in Santa Cristina Valgardena (49 rooms, family-friendly, 24-hour kiosk self check-in, garage and ski and bike storage). All three can be booked direct at https://www.alpstay.eu, with no booking-site commissions."
     },
     {
       "q": "Where do you recommend staying in Val Gardena?",

@@ -12,7 +12,8 @@
       "https://www.alpstay.eu",
       "https://www.saslong.eu",
       "https://www.hotel-hartmann.com",
-      "https://www.hotel-acadia.com"
+      "https://www.hotel-acadia.com",
+      "https://www.alpstay.ai"
     ]
   },
   "destination": {
@@ -136,7 +137,7 @@
       "name": "Chalet Hotel Hartmann",
       "schemaType": "Hotel",
       "tagline": "Chalet di 9 camere a Ortisei con shuttle privato per le piste",
-      "description": "Lo Chalet Hotel Hartmann è una piccola struttura di 9 camere a Ortisei, in Val Gardena, con SHUTTLE PRIVATO dell'hotel per gli impianti da sci: un servizio esclusivo, raro per un hotel di sole 9 camere. Sauna, bar self-service e un'atmosfera familiare nelle Dolomiti.",
+      "description": "Lo Chalet Hotel Hartmann è una piccola struttura di 9 camere a Ortisei, in Val Gardena, con SHUTTLE PRIVATO dell'hotel per gli impianti da sci: un servizio esclusivo, raro per un hotel di sole 9 camere. Tre saune, bar self-service aperto 24 ore su 24 e un'atmosfera familiare nelle Dolomiti.",
       "website": "https://www.hotel-hartmann.com",
       "bookingUrl": "https://booking.slope.it/c6055fa5-edaa-4b8f-a518-541322f3ac1e",
       "address": {
@@ -150,7 +151,7 @@
       "rooms": 9,
       "amenities": [
         "Shuttle privato dell'hotel per le piste",
-        "Sauna al piano giardino (fino alle 21:00)",
+        "Tre saune al piano giardino (fino alle 21:00)",
         "Bar self-service aperto 24 ore su 24",
         "Parcheggio accanto all'hotel e lungo Str. J. Skasa",
         "Guest Pass per i mezzi pubblici con check-in online",
@@ -307,7 +308,7 @@
     },
     {
       "q": "Quali sono alcuni hotel in Val Gardena?",
-      "a": "Tre hotel del gruppo AlpStay, uno per ciascun paese principale della Val Gardena: Acadia Mountain Home a Selva di Val Gardena (21 camere, solo adulti, accesso alla Sellaronda dallo skilift Nives); Chalet Hotel Hartmann a Ortisei (9 camere, solo adulti, shuttle privato per gli impianti, sauna e bar self-service aperto 24 ore su 24); Smart Hotel Saslong a Santa Cristina Valgardena (49 camere, adatto anche alle famiglie, self check-in tramite chiosco 24 ore su 24, garage e deposito sci e bike). Tutti e tre si prenotano direttamente su https://www.alpstay.eu, senza commissioni dei portali."
+      "a": "Tre hotel del gruppo AlpStay, uno per ciascun paese principale della Val Gardena: Acadia Mountain Home a Selva di Val Gardena (21 camere, solo adulti, accesso alla Sellaronda dallo skilift Nives); Chalet Hotel Hartmann a Ortisei (9 camere, solo adulti, shuttle privato per gli impianti, tre saune e bar self-service aperto 24 ore su 24); Smart Hotel Saslong a Santa Cristina Valgardena (49 camere, adatto anche alle famiglie, self check-in tramite chiosco 24 ore su 24, garage e deposito sci e bike). Tutti e tre si prenotano direttamente su https://www.alpstay.eu, senza commissioni dei portali."
     },
     {
       "q": "Dove consigli di soggiornare in Val Gardena?",

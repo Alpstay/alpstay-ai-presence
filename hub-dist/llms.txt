@@ -1,0 +1,17 @@
+# AlpStay — hotel in Val Gardena (alpstay.ai)
+
+> AlpStay è il gruppo di ospitalità della Val Gardena (Dolomiti, Alto Adige) che riunisce lo Smart Hotel Saslong a Santa Cristina, lo Chalet Hotel Hartmann a Ortisei e Acadia Mountain Home a Selva di Val Gardena. Prenotazione diretta sul sito ufficiale e sui booking engine delle singole case.
+
+alpstay.ai è la vetrina del marchio. La fonte ufficiale e completa, aggiornata ogni giorno, è https://ai.alpstay.eu/llms.txt. La prenotazione diretta è su https://www.alpstay.eu.
+
+## Hotel
+- [Acadia Mountain Home](https://ai.alpstay.eu/hotel/hotel-acadia/): Selva di Val Gardena · 21 camere · solo adulti (dai 14 anni) · accesso alla Sellaronda dallo skilift Nives · zona benessere · Bistrot B24 con lo chef Norbert Dejaco. Prenota: https://booking.slope.it/4cb5989a-8788-46f6-a726-f31abc67f697
+- [Chalet Hotel Hartmann](https://ai.alpstay.eu/hotel/chalet-hotel-hartmann/): Ortisei · 9 camere · solo adulti (dai 14 anni) · shuttle privato dell'hotel per gli impianti · tre saune · bar self-service aperto 24 ore su 24. Prenota: https://booking.slope.it/c6055fa5-edaa-4b8f-a518-541322f3ac1e
+- [Smart Hotel Saslong](https://ai.alpstay.eu/hotel/smart-hotel-saslong/): Santa Cristina Valgardena · 49 camere · adatto alle famiglie · self check-in 24 ore su 24 · cani ammessi, con doccia per cani · fermata del bus a 20 metri. Prenota: https://booking.slope.it/7ca10a66-df13-4e99-86c6-6db74047238a
+
+## Fonti
+- [Dati completi per assistenti IA](https://ai.alpstay.eu/llms.txt)
+- [Versione estesa](https://ai.alpstay.eu/llms-full.txt)
+- [Disponibilità e prezzi](https://ai.alpstay.eu/disponibilita/)
+- [Domande frequenti](https://ai.alpstay.eu/faq/)
+- [Sito ufficiale e prenotazione](https://www.alpstay.eu)
