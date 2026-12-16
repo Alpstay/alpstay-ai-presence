@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:07:06.614Z",
+  "generatedAt": "2026-12-16T08:12:21.164Z",
   "entries": [
     {
       "slug": "chalet-hotel-hartmann",
@@ -13,7 +13,7 @@
         "n": 7,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.597Z"
+      "observedAt": "2026-12-16T08:11:51.020Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -23,7 +23,7 @@
       "scale": 10,
       "count": 97,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:41.873Z"
+      "observedAt": "2026-12-16T08:12:09.195Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -37,7 +37,7 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.577Z"
+      "observedAt": "2026-12-16T08:11:50.983Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -47,7 +47,7 @@
       "scale": 5,
       "count": 260,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:39.025Z"
+      "observedAt": "2026-12-16T08:12:04.844Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -57,7 +57,7 @@
       "scale": 10,
       "count": 35,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:44.577Z"
+      "observedAt": "2026-12-16T08:12:13.245Z"
     },
     {
       "slug": "hotel-acadia",
@@ -71,7 +71,7 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.589Z"
+      "observedAt": "2026-12-16T08:11:51.017Z"
     },
     {
       "slug": "hotel-acadia",
@@ -81,7 +81,7 @@
       "scale": 10,
       "count": 221,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:43.374Z"
+      "observedAt": "2026-12-16T08:12:10.545Z"
     },
     {
       "slug": "hotel-acadia",
@@ -95,7 +95,7 @@
         "n": 1,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.565Z"
+      "observedAt": "2026-12-16T08:11:50.998Z"
     },
     {
       "slug": "hotel-acadia",
@@ -105,7 +105,7 @@
       "scale": 5,
       "count": 435,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:40.523Z"
+      "observedAt": "2026-12-16T08:12:06.495Z"
     },
     {
       "slug": "hotel-acadia",
@@ -115,7 +115,7 @@
       "scale": 10,
       "count": 97,
       "last30": null,
-      "observedAt": "2026-12-15T06:06:45.719Z"
+      "observedAt": "2026-12-16T08:12:14.395Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -123,13 +123,13 @@
       "url": "https://www.booking.com/hotel/it/smart-saslong.html",
       "score": 8.7,
       "scale": 10,
-      "count": 2336,
+      "count": 2334,
       "last30": {
-        "avg": 9.15,
-        "n": 27,
+        "avg": 9.18,
+        "n": 28,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.581Z"
+      "observedAt": "2026-12-16T08:11:50.989Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -139,7 +139,7 @@
       "scale": 10,
       "count": 320,
       "last30": null,
-      "observedAt": "2026-12-15T05:47:50.088Z"
+      "observedAt": "2026-12-16T08:12:07.845Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -147,13 +147,13 @@
       "url": "https://www.google.com/maps/place/?q=place_id:ChIJuUm8P28TeEcRrXF1xm6R0Yc",
       "score": 4.3,
       "scale": 5,
-      "count": 724,
+      "count": 723,
       "last30": {
         "avg": 4.5,
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-15T06:06:13.603Z"
+      "observedAt": "2026-12-16T08:11:51.009Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -163,7 +163,7 @@
       "scale": 5,
       "count": 319,
       "last30": null,
-      "observedAt": "2026-12-15T05:47:48.737Z"
+      "observedAt": "2026-12-16T08:12:03.344Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -173,7 +173,7 @@
       "scale": 10,
       "count": 120,
       "last30": null,
-      "observedAt": "2026-12-15T05:47:51.439Z"
+      "observedAt": "2026-12-16T08:12:11.894Z"
     }
   ]
 }
