@@ -140,8 +140,11 @@ function parseScrape(s: ScrapeResult): { source: ReviewSource; slug: string; sco
   if (/expedia\./.test(s.url)) {
     const slug = slugBy("expedia", (x) => s.url.includes(`.${x.id}.`));
     m = /(\d{1,2}(?:\.\d)?) out of 10/.exec(md);
-    const c = /out of ([\d,]+) reviews/.exec(md) ?? /([\d,]+) reviews/.exec(md);
-    return slug && m && c ? { source: "expedia", slug, score: num(m[1]), count: num(c[1]) } : null;
+    // Il totale è nei metadati della pagina; il testo contiene anche gli "(N reviews)" di altre strutture.
+    const meta = Number(String(s.metadata["reviewCount"] ?? "").replace(/[^\d]/g, ""));
+    const c = /out of ([\d,]+) reviews/.exec(md);
+    const count = Number.isFinite(meta) && meta > 0 ? meta : c ? num(c[1]) : NaN;
+    return slug && m && Number.isFinite(count) ? { source: "expedia", slug, score: num(m[1]), count } : null;
   }
   if (/trip\.com/.test(s.url)) {
     const slug = slugBy("tripcom", (x) => s.url.includes(`hotel-detail-${x.id}/`));

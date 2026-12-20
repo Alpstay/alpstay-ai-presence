@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:12:13.872Z",
+  "generatedAt": "2026-12-20T08:12:52.300Z",
   "entries": [
     {
       "slug": "chalet-hotel-hartmann",
@@ -7,13 +7,13 @@
       "url": "https://www.booking.com/hotel/it/hartmann.html",
       "score": 9.4,
       "scale": 10,
-      "count": 676,
+      "count": 678,
       "last30": {
-        "avg": 9.75,
-        "n": 8,
+        "avg": 9.78,
+        "n": 9,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.718Z"
+      "observedAt": "2026-12-20T08:12:07.304Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -23,7 +23,7 @@
       "scale": 10,
       "count": 97,
       "last30": null,
-      "observedAt": "2026-12-17T08:11:59.783Z"
+      "observedAt": "2026-12-20T08:12:13.617Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -37,7 +37,7 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.808Z"
+      "observedAt": "2026-12-20T08:12:07.317Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -45,9 +45,9 @@
       "url": "https://www.tripadvisor.com/Hotel_Review-g194841-d497424-Reviews-Alpstay_Chalet_Hotel_Hartmann_Adults_Only-Ortisei_Val_Gardena_Province_of_South_Tyrol_T.html",
       "score": 4.6,
       "scale": 5,
-      "count": 260,
+      "count": 261,
       "last30": null,
-      "observedAt": "2026-12-17T08:11:55.588Z"
+      "observedAt": "2026-12-20T08:12:12.567Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -55,9 +55,9 @@
       "url": "https://www.trip.com/hotels/ortisei-hotel-detail-7042316/alpstay-chalet-hotel-hartmann-adults-only/",
       "score": 9.1,
       "scale": 10,
-      "count": 35,
+      "count": 36,
       "last30": null,
-      "observedAt": "2026-12-17T08:12:03.840Z"
+      "observedAt": "2026-12-20T08:12:14.518Z"
     },
     {
       "slug": "hotel-acadia",
@@ -65,13 +65,13 @@
       "url": "https://www.booking.com/hotel/it/acadia.html",
       "score": 9.3,
       "scale": 10,
-      "count": 660,
+      "count": 659,
       "last30": {
-        "avg": 10,
-        "n": 2,
+        "avg": 9.67,
+        "n": 3,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.726Z"
+      "observedAt": "2026-12-20T08:12:07.330Z"
     },
     {
       "slug": "hotel-acadia",
@@ -79,23 +79,23 @@
       "url": "https://www.expedia.com/Selva-Di-Val-Gardena-Hotels-Hotel-Acadia-Mountain-Home-Adults-Only.h6309433.Hotel-Information",
       "score": 9.6,
       "scale": 10,
-      "count": 221,
+      "count": 222,
       "last30": null,
-      "observedAt": "2026-12-17T08:12:01.282Z"
+      "observedAt": "2026-12-20T08:12:16.767Z"
     },
     {
       "slug": "hotel-acadia",
       "source": "google",
       "url": "https://www.google.com/maps/place/?q=place_id:ChIJsxK0euUUeEcRWujQg-9y48Y",
-      "score": 4.5,
+      "score": 4.4,
       "scale": 5,
-      "count": 223,
+      "count": 224,
       "last30": {
         "avg": 5,
         "n": 1,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.756Z"
+      "observedAt": "2026-12-20T08:12:07.334Z"
     },
     {
       "slug": "hotel-acadia",
@@ -105,7 +105,7 @@
       "scale": 5,
       "count": 435,
       "last30": null,
-      "observedAt": "2026-12-17T08:11:57.082Z"
+      "observedAt": "2026-12-20T08:12:15.718Z"
     },
     {
       "slug": "hotel-acadia",
@@ -113,9 +113,9 @@
       "url": "https://www.trip.com/hotels/selva-di-val-gardena-hotel-detail-4378844/alpstay-hotel-acadia-adults-only/",
       "score": 9.4,
       "scale": 10,
-      "count": 97,
+      "count": 98,
       "last30": null,
-      "observedAt": "2026-12-17T08:12:04.976Z"
+      "observedAt": "2026-12-20T08:12:17.542Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -123,13 +123,13 @@
       "url": "https://www.booking.com/hotel/it/smart-saslong.html",
       "score": 8.7,
       "scale": 10,
-      "count": 2332,
+      "count": 2335,
       "last30": {
-        "avg": 9.09,
-        "n": 32,
+        "avg": 8.9,
+        "n": 40,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.725Z"
+      "observedAt": "2026-12-20T08:12:07.309Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -139,7 +139,7 @@
       "scale": 10,
       "count": 320,
       "last30": null,
-      "observedAt": "2026-12-17T08:11:58.432Z"
+      "observedAt": "2026-12-20T08:12:10.317Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -147,13 +147,13 @@
       "url": "https://www.google.com/maps/place/?q=place_id:ChIJuUm8P28TeEcRrXF1xm6R0Yc",
       "score": 4.3,
       "scale": 5,
-      "count": 723,
+      "count": 726,
       "last30": {
-        "avg": 4.5,
-        "n": 2,
+        "avg": 4.75,
+        "n": 4,
         "complete": true
       },
-      "observedAt": "2026-12-17T08:11:50.729Z"
+      "observedAt": "2026-12-20T08:12:07.349Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -163,7 +163,7 @@
       "scale": 5,
       "count": 319,
       "last30": null,
-      "observedAt": "2026-12-17T08:11:53.934Z"
+      "observedAt": "2026-12-20T08:12:09.417Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -171,9 +171,9 @@
       "url": "https://www.trip.com/hotels/santa-cristina-in-val-gardena-hotel-detail-4227648/alpstay-smart-hotel-saslong/",
       "score": 9.2,
       "scale": 10,
-      "count": 120,
+      "count": 121,
       "last30": null,
-      "observedAt": "2026-12-17T08:12:02.632Z"
+      "observedAt": "2026-12-20T08:12:11.368Z"
     }
   ]
 }
