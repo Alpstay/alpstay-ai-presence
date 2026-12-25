@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:13:31.151Z",
+  "generatedAt": "2026-12-25T08:02:21.051Z",
   "entries": [
     {
       "slug": "chalet-hotel-hartmann",
@@ -7,13 +7,13 @@
       "url": "https://www.booking.com/hotel/it/hartmann.html",
       "score": 9.4,
       "scale": 10,
-      "count": 679,
+      "count": 680,
       "last30": {
-        "avg": 9.8,
-        "n": 10,
+        "avg": 9.5,
+        "n": 12,
         "complete": true
       },
-      "observedAt": "2026-12-21T10:13:18.174Z"
+      "observedAt": "2026-12-25T08:00:54.343Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -23,7 +23,7 @@
       "scale": 10,
       "count": 97,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:13.617Z"
+      "observedAt": "2026-12-25T08:00:43.288Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -37,7 +37,7 @@
         "n": 3,
         "complete": true
       },
-      "observedAt": "2026-12-21T10:13:18.586Z"
+      "observedAt": "2026-12-25T08:00:54.347Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -47,7 +47,7 @@
       "scale": 5,
       "count": 261,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:12.567Z"
+      "observedAt": "2026-12-25T08:00:42.237Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -57,7 +57,7 @@
       "scale": 10,
       "count": 36,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:14.518Z"
+      "observedAt": "2026-12-25T08:00:44.337Z"
     },
     {
       "slug": "hotel-acadia",
@@ -65,13 +65,13 @@
       "url": "https://www.booking.com/hotel/it/acadia.html",
       "score": 9.3,
       "scale": 10,
-      "count": 659,
+      "count": 661,
       "last30": {
-        "avg": 9.67,
-        "n": 3,
+        "avg": 9.4,
+        "n": 5,
         "complete": true
       },
-      "observedAt": "2026-12-21T10:13:18.088Z"
+      "observedAt": "2026-12-25T08:00:54.340Z"
     },
     {
       "slug": "hotel-acadia",
@@ -81,7 +81,7 @@
       "scale": 10,
       "count": 222,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:16.767Z"
+      "observedAt": "2026-12-25T08:00:46.737Z"
     },
     {
       "slug": "hotel-acadia",
@@ -95,7 +95,7 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-21T10:13:18.587Z"
+      "observedAt": "2026-12-25T08:00:54.347Z"
     },
     {
       "slug": "hotel-acadia",
@@ -105,7 +105,7 @@
       "scale": 5,
       "count": 435,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:15.718Z"
+      "observedAt": "2026-12-25T08:00:45.537Z"
     },
     {
       "slug": "hotel-acadia",
@@ -115,7 +115,7 @@
       "scale": 10,
       "count": 98,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:17.542Z"
+      "observedAt": "2026-12-25T08:00:47.547Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -123,23 +123,23 @@
       "url": "https://www.booking.com/hotel/it/smart-saslong.html",
       "score": 8.7,
       "scale": 10,
-      "count": 2337,
+      "count": 2340,
       "last30": {
-        "avg": 8.93,
-        "n": 45,
-        "complete": true
+        "avg": 8.9,
+        "n": 50,
+        "complete": false
       },
-      "observedAt": "2026-12-21T10:13:18.095Z"
+      "observedAt": "2026-12-25T08:00:54.706Z"
     },
     {
       "slug": "smart-hotel-saslong",
       "source": "expedia",
       "url": "https://www.expedia.com/Santa-Cristina-Val-Gardena-Hotels-Smart-Hotel-Saslong.h4603543.Hotel-Information",
-      "score": 8.8,
+      "score": 9,
       "scale": 10,
-      "count": 320,
+      "count": 321,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:10.317Z"
+      "observedAt": "2026-12-25T08:00:39.987Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -153,7 +153,7 @@
         "n": 4,
         "complete": true
       },
-      "observedAt": "2026-12-21T10:13:18.682Z"
+      "observedAt": "2026-12-25T08:00:54.405Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -163,7 +163,7 @@
       "scale": 5,
       "count": 319,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:09.417Z"
+      "observedAt": "2026-12-25T08:00:38.787Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -171,9 +171,9 @@
       "url": "https://www.trip.com/hotels/santa-cristina-in-val-gardena-hotel-detail-4227648/alpstay-smart-hotel-saslong/",
       "score": 9.2,
       "scale": 10,
-      "count": 121,
+      "count": 122,
       "last30": null,
-      "observedAt": "2026-12-20T08:12:11.368Z"
+      "observedAt": "2026-12-25T08:00:41.037Z"
     }
   ]
 }
