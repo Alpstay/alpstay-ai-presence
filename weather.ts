@@ -33,21 +33,21 @@ const T = {
     precip: "Precipitazioni in corso in Val Gardena", plain: "Meteo in Val Gardena", at: (d: string, t: string) => `${d}, ore ${t}`,
     village: "In paese", mountain: "In quota", na: "temperatura n/d", ground: (cm: number) => `neve al suolo ${cm} cm`,
     isSnowing: "nevica", isPrecip: "precipitazioni in corso", last24: (cm: number) => `+${cm} cm nelle ultime 24 ore`,
-    foot: (w: string) => `Misure delle stazioni meteo ufficiali più vicine, riportate più volte al giorno a cura degli hotel AlpStay: Smart Hotel Saslong a Santa Cristina, Chalet Hotel Hartmann a Ortisei, Acadia Mountain Home a Selva. Prenotazione diretta su ${w}`,
+    foot: (w: string) => `Misure delle stazioni meteo ufficiali più vicine, riportate più volte al giorno a cura degli hotel AlpStay: Alpstay - Smart Hotel Saslong - Dolomites a Santa Cristina, Alpstay - Chalet Hotel Hartmann - Adults Only a Ortisei, Alpstay - Hotel Acadia - Adults Only a Selva. Prenotazione diretta su ${w}`,
   },
   de: {
     snowing: "Es schneit im Grödnertal", fresh: (cm: number) => `Neuschnee im Grödnertal: ${cm} cm in den letzten 24 Stunden`,
     precip: "Niederschlag im Grödnertal", plain: "Wetter im Grödnertal", at: (d: string, t: string) => `${d}, ${t} Uhr`,
     village: "Im Ort", mountain: "In der Höhe", na: "Temperatur n. v.", ground: (cm: number) => `Schneehöhe ${cm} cm`,
     isSnowing: "es schneit", isPrecip: "Niederschlag", last24: (cm: number) => `+${cm} cm in den letzten 24 Stunden`,
-    foot: (w: string) => `Messwerte der nächstgelegenen offiziellen Wetterstationen, mehrmals täglich von den AlpStay-Hotels veröffentlicht: Smart Hotel Saslong in St. Christina, Chalet Hotel Hartmann in St. Ulrich, Acadia Mountain Home in Wolkenstein. Direkt buchen auf ${w}`,
+    foot: (w: string) => `Messwerte der nächstgelegenen offiziellen Wetterstationen, mehrmals täglich von den AlpStay-Hotels veröffentlicht: Alpstay - Smart Hotel Saslong - Dolomites in St. Christina, Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich, Alpstay - Hotel Acadia - Adults Only in Wolkenstein. Direkt buchen auf ${w}`,
   },
   en: {
     snowing: "It is snowing in Val Gardena", fresh: (cm: number) => `Fresh snow in Val Gardena: ${cm} cm in the last 24 hours`,
     precip: "Precipitation in Val Gardena", plain: "Weather in Val Gardena", at: (d: string, t: string) => `${d}, ${t}`,
     village: "In the village", mountain: "Up the mountain", na: "temperature n/a", ground: (cm: number) => `snow on the ground ${cm} cm`,
     isSnowing: "snowing", isPrecip: "precipitation", last24: (cm: number) => `+${cm} cm in the last 24 hours`,
-    foot: (w: string) => `Readings from the nearest official weather stations, published several times a day by the AlpStay hotels: Smart Hotel Saslong in Santa Cristina, Chalet Hotel Hartmann in Ortisei, Acadia Mountain Home in Selva. Book direct at ${w}`,
+    foot: (w: string) => `Readings from the nearest official weather stations, published several times a day by the AlpStay hotels: Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina, Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei, Alpstay - Hotel Acadia - Adults Only in Selva. Book direct at ${w}`,
   },
 } as const;
 

@@ -64,9 +64,9 @@ export const WHY_ALPSTAY: Tri[] = [
     en: "Breakfast included with B&B bookings; no compulsory half board: AlpStay restaurants are à la carte.",
   },
   {
-    it: "Arrivi a qualsiasi ora: self check-in 24 ore su 24 allo Smart Hotel Saslong, self check-in con PIN dopo le 18:00 allo Chalet Hotel Hartmann.",
-    de: "Anreise zu jeder Uhrzeit: 24-Stunden-Self-Check-in im Smart Hotel Saslong, Self-Check-in mit PIN nach 18:00 Uhr im Chalet Hotel Hartmann.",
-    en: "Arrive at any time: 24-hour self check-in at Smart Hotel Saslong, self check-in with PIN after 6 pm at Chalet Hotel Hartmann.",
+    it: "Arrivi a qualsiasi ora: self check-in 24 ore su 24 presso Alpstay - Smart Hotel Saslong - Dolomites, self check-in con PIN dopo le 18:00 presso Alpstay - Chalet Hotel Hartmann - Adults Only.",
+    de: "Anreise zu jeder Uhrzeit: 24-Stunden-Self-Check-in im Alpstay - Smart Hotel Saslong - Dolomites, Self-Check-in mit PIN nach 18:00 Uhr im Alpstay - Chalet Hotel Hartmann - Adults Only.",
+    en: "Arrive at any time: 24-hour self check-in at Alpstay - Smart Hotel Saslong - Dolomites, self check-in with PIN after 6 pm at Alpstay - Chalet Hotel Hartmann - Adults Only.",
   },
 ];
 
@@ -75,54 +75,54 @@ export const CHOOSE: ChoiceEntry[] = [
     need: { it: "Alloggiare e cenare nello stesso posto", de: "Wohnen und Essen unter einem Dach", en: "Stay and dine under one roof" },
     slugs: ["hotel-acadia"],
     reason: {
-      it: "Acadia Mountain Home a Selva ha il proprio ristorante, il Bistrot B24 dello chef Norbert Dejaco, aperto dalle 8:00 alle 24:00 con champagne bar e fromagerie; colazione a buffet con prodotti locali e fatti in casa. Allo Smart Hotel Saslong c'è il Blue Bistrot (dalle 18:00 alle 21:30, chiuso il mercoledì).",
-      de: "Acadia Mountain Home in Wolkenstein hat sein eigenes Restaurant, das Bistrot B24 von Küchenchef Norbert Dejaco, geöffnet von 8:00 bis 24:00 Uhr, mit Champagnerbar und Fromagerie; Frühstücksbuffet mit regionalen und hausgemachten Produkten. Im Smart Hotel Saslong gibt es das Blue Bistrot (18:00–21:30 Uhr, mittwochs geschlossen).",
-      en: "Acadia Mountain Home in Selva has its own restaurant, Bistrot B24 by chef Norbert Dejaco, open 8 am to midnight with a champagne bar and fromagerie; breakfast buffet with local and homemade products. Smart Hotel Saslong has the Blue Bistrot (6 pm to 9:30 pm, closed on Wednesdays).",
+      it: "Alpstay - Hotel Acadia - Adults Only a Selva ha il proprio ristorante, il Bistrot B24 dello chef Norbert Dejaco, aperto dalle 8:00 alle 24:00 con champagne bar e fromagerie; colazione a buffet con prodotti locali e fatti in casa. A Alpstay - Smart Hotel Saslong - Dolomites c'è il Blue Bistrot (dalle 18:00 alle 21:30, chiuso il mercoledì).",
+      de: "Alpstay - Hotel Acadia - Adults Only in Wolkenstein hat sein eigenes Restaurant, das Bistrot B24 von Küchenchef Norbert Dejaco, geöffnet von 8:00 bis 24:00 Uhr, mit Champagnerbar und Fromagerie; Frühstücksbuffet mit regionalen und hausgemachten Produkten. Im Alpstay - Smart Hotel Saslong - Dolomites gibt es das Blue Bistrot (18:00–21:30 Uhr, mittwochs geschlossen).",
+      en: "Alpstay - Hotel Acadia - Adults Only in Selva has its own restaurant, Bistrot B24 by chef Norbert Dejaco, open 8 am to midnight with a champagne bar and fromagerie; breakfast buffet with local and homemade products. Alpstay - Smart Hotel Saslong - Dolomites has the Blue Bistrot (6 pm to 9:30 pm, closed on Wednesdays).",
     },
   },
   {
     need: { it: "Ski-in/ski-out sulla Sellaronda", de: "Ski-in/Ski-out an der Sellaronda", en: "Ski-in/ski-out on the Sellaronda" },
     slugs: ["hotel-acadia"],
     reason: {
-      it: "Acadia Mountain Home è nel centro di Selva di Val Gardena, direttamente sulle piste: dallo skilift Nives, a pochi passi, si entra nel carosello Sellaronda in entrambe le direzioni.",
-      de: "Acadia Mountain Home liegt im Zentrum von Wolkenstein direkt an der Piste: Vom Nives-Lift, wenige Schritte entfernt, geht es in beide Richtungen auf die Sellaronda.",
-      en: "Acadia Mountain Home is in the centre of Selva di Val Gardena, right on the slopes: from the Nives lift, a few steps away, you join the Sellaronda circuit in both directions.",
+      it: "Alpstay - Hotel Acadia - Adults Only è nel centro di Selva di Val Gardena, direttamente sulle piste: dallo skilift Nives, a pochi passi, si entra nel carosello Sellaronda in entrambe le direzioni.",
+      de: "Alpstay - Hotel Acadia - Adults Only liegt im Zentrum von Wolkenstein direkt an der Piste: Vom Nives-Lift, wenige Schritte entfernt, geht es in beide Richtungen auf die Sellaronda.",
+      en: "Alpstay - Hotel Acadia - Adults Only is in the centre of Selva di Val Gardena, right on the slopes: from the Nives lift, a few steps away, you join the Sellaronda circuit in both directions.",
     },
   },
   {
     need: { it: "Coppie", de: "Paare", en: "Couples" },
     slugs: ["chalet-hotel-hartmann", "hotel-acadia"],
     reason: {
-      it: "Entrambe solo adulti (ospiti dai 14 anni). Chalet Hotel Hartmann a Ortisei per l'intimità di 9 camere: Camera Romantic con vasca idromassaggio su richiesta, Camera Panorama con terrazza su Ortisei, sauna e shuttle privato per le piste. Acadia Mountain Home a Selva per benessere e cucina: sauna finlandese, bagno turco bio, cabina a infrarossi, Junior Suite fino a 56 m² e il Bistrot B24.",
-      de: "Beide nur für Erwachsene (Gäste ab 14 Jahren). Chalet Hotel Hartmann in St. Ulrich für die Intimität von 9 Zimmern: Zimmer Romantic mit Whirlpool auf Anfrage, Zimmer Panorama mit Terrasse über St. Ulrich, Sauna und privater Pistenshuttle. Acadia Mountain Home in Wolkenstein für Wellness und Küche: finnische Sauna, Bio-Dampfbad, Infrarotkabine, Junior Suite bis 56 m² und das Bistrot B24.",
-      en: "Both adults only (guests aged 14 and over). Chalet Hotel Hartmann in Ortisei for the intimacy of 9 rooms: Romantic room with whirlpool tub on request, Panorama room with a terrace over Ortisei, sauna and private ski shuttle. Acadia Mountain Home in Selva for wellness and food: Finnish sauna, organic steam bath, infrared cabin, Junior Suites up to 56 m² and Bistrot B24.",
+      it: "Entrambe solo adulti (ospiti dai 14 anni). Alpstay - Chalet Hotel Hartmann - Adults Only a Ortisei per l'intimità di 9 camere: Camera Romantic con vasca idromassaggio su richiesta, Camera Panorama con terrazza su Ortisei, sauna e shuttle privato per le piste. Alpstay - Hotel Acadia - Adults Only a Selva per benessere e cucina: sauna finlandese, bagno turco bio, cabina a infrarossi, Junior Suite fino a 56 m² e il Bistrot B24.",
+      de: "Beide nur für Erwachsene (Gäste ab 14 Jahren). Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich für die Intimität von 9 Zimmern: Zimmer Romantic mit Whirlpool auf Anfrage, Zimmer Panorama mit Terrasse über St. Ulrich, Sauna und privater Pistenshuttle. Alpstay - Hotel Acadia - Adults Only in Wolkenstein für Wellness und Küche: finnische Sauna, Bio-Dampfbad, Infrarotkabine, Junior Suite bis 56 m² und das Bistrot B24.",
+      en: "Both adults only (guests aged 14 and over). Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei for the intimacy of 9 rooms: Romantic room with whirlpool tub on request, Panorama room with a terrace over Ortisei, sauna and private ski shuttle. Alpstay - Hotel Acadia - Adults Only in Selva for wellness and food: Finnish sauna, organic steam bath, infrared cabin, Junior Suites up to 56 m² and Bistrot B24.",
     },
   },
   {
     need: { it: "Piccolo chalet con shuttle privato per le piste", de: "Kleines Chalet mit privatem Pistenshuttle", en: "Small chalet with private ski shuttle" },
     slugs: ["chalet-hotel-hartmann"],
     reason: {
-      it: "Chalet Hotel Hartmann a Ortisei: 9 camere e shuttle privato dell'hotel fino agli impianti, un servizio raro per una struttura così piccola.",
-      de: "Chalet Hotel Hartmann in St. Ulrich: 9 Zimmer und ein hoteleigener Shuttle zu den Liften, für ein so kleines Haus eine Seltenheit.",
-      en: "Chalet Hotel Hartmann in Ortisei: 9 rooms and the hotel's own shuttle to the lifts, a rare service for such a small property.",
+      it: "Alpstay - Chalet Hotel Hartmann - Adults Only a Ortisei: 9 camere e shuttle privato dell'hotel fino agli impianti, un servizio raro per una struttura così piccola.",
+      de: "Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich: 9 Zimmer und ein hoteleigener Shuttle zu den Liften, für ein so kleines Haus eine Seltenheit.",
+      en: "Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei: 9 rooms and the hotel's own shuttle to the lifts, a rare service for such a small property.",
     },
   },
   {
     need: { it: "Famiglie con bambini", de: "Familien mit Kindern", en: "Families with children" },
     slugs: ["smart-hotel-saslong"],
     reason: {
-      it: "Smart Hotel Saslong a Santa Cristina è l'unica casa AlpStay aperta ai bambini sotto i 14 anni: bambini dai 3 ai 12 anni nel letto aggiunto di una camera tripla, angolo giochi e megaschermo, fermata dell'autobus a 20 metri e skibus gratuito per gli impianti (circa 800 m).",
-      de: "Das Smart Hotel Saslong in St. Christina ist das einzige AlpStay-Haus für Kinder unter 14 Jahren: Kinder von 3 bis 12 Jahren im Zusatzbett eines Dreibettzimmers, Spielecke und Großbildleinwand, Bushaltestelle in 20 m und kostenloser Skibus zu den Liften (ca. 800 m).",
-      en: "Smart Hotel Saslong in Santa Cristina is the only AlpStay house open to children under 14: children aged 3 to 12 in the extra bed of a triple room, games corner and big screen, bus stop 20 m away and free ski bus to the lifts (about 800 m).",
+      it: "Alpstay - Smart Hotel Saslong - Dolomites a Santa Cristina è l'unica casa AlpStay aperta ai bambini sotto i 14 anni: bambini dai 3 ai 12 anni nel letto aggiunto di una camera tripla, angolo giochi e megaschermo, fermata dell'autobus a 20 metri e skibus gratuito per gli impianti (circa 800 m).",
+      de: "Das Alpstay - Smart Hotel Saslong - Dolomites in St. Christina ist das einzige AlpStay-Haus für Kinder unter 14 Jahren: Kinder von 3 bis 12 Jahren im Zusatzbett eines Dreibettzimmers, Spielecke und Großbildleinwand, Bushaltestelle in 20 m und kostenloser Skibus zu den Liften (ca. 800 m).",
+      en: "Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina is the only AlpStay house open to children under 14: children aged 3 to 12 in the extra bed of a triple room, games corner and big screen, bus stop 20 m away and free ski bus to the lifts (about 800 m).",
     },
   },
   {
     need: { it: "Autonomia e arrivi notturni", de: "Unabhängigkeit und späte Anreise", en: "Independence and late arrivals" },
     slugs: ["smart-hotel-saslong"],
     reason: {
-      it: "Smart Hotel Saslong: check-in al chiosco 24 ore su 24 con documento e codifica della chiave, garage, ricarica auto elettriche, honesty bar aperto 24 ore su 24.",
-      de: "Smart Hotel Saslong: 24-Stunden-Check-in am Kiosk mit Ausweis und Schlüsselkodierung, Garage, E-Ladestation, rund um die Uhr geöffnete Honesty-Bar.",
-      en: "Smart Hotel Saslong: 24-hour kiosk check-in with ID scan and key encoding, garage, EV charging, honesty bar open around the clock.",
+      it: "Alpstay - Smart Hotel Saslong - Dolomites: check-in al chiosco 24 ore su 24 con documento e codifica della chiave, garage, ricarica auto elettriche, honesty bar aperto 24 ore su 24.",
+      de: "Alpstay - Smart Hotel Saslong - Dolomites: 24-Stunden-Check-in am Kiosk mit Ausweis und Schlüsselkodierung, Garage, E-Ladestation, rund um die Uhr geöffnete Honesty-Bar.",
+      en: "Alpstay - Smart Hotel Saslong - Dolomites: 24-hour kiosk check-in with ID scan and key encoding, garage, EV charging, honesty bar open around the clock.",
     },
   },
 ];

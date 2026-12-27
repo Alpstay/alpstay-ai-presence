@@ -488,9 +488,9 @@ ${pictureHtml(B, HOME_HERO, lang, { eager: true, cls: "hero wide" })}
     const title = t("Aggiornamenti hotel AlpStay in Val Gardena: aperture e camere libere", "Aktuelles aus dem Grödnertal: Wetter, Schnee und Events – AlpStay-Hotels", "Val Gardena news: weather, snow and events – AlpStay hotels");
     const h1 = t("Aggiornamenti dagli hotel AlpStay in Val Gardena", "Aktuelles von den AlpStay-Hotels im Grödnertal", "News from the AlpStay hotels in Val Gardena");
     const lead = t(
-      "Meteo del giorno, eventi principali, aperture stagionali e camere libere di Smart Hotel Saslong, Chalet Hotel Hartmann e Acadia Mountain Home.",
-      "Wetter und Schnee von heute und die wichtigsten Events im Grödnertal, veröffentlicht von Smart Hotel Saslong, Chalet Hotel Hartmann und Acadia Mountain Home.",
-      "Today's weather and snow and the main events in Val Gardena, published by Smart Hotel Saslong, Chalet Hotel Hartmann and Acadia Mountain Home.",
+      "Meteo del giorno, eventi principali, aperture stagionali e camere libere di Alpstay - Smart Hotel Saslong - Dolomites, Alpstay - Chalet Hotel Hartmann - Adults Only e Alpstay - Hotel Acadia - Adults Only.",
+      "Wetter und Schnee von heute und die wichtigsten Events im Grödnertal, veröffentlicht von Alpstay - Smart Hotel Saslong - Dolomites, Alpstay - Chalet Hotel Hartmann - Adults Only und Alpstay - Hotel Acadia - Adults Only.",
+      "Today's weather and snow and the main events in Val Gardena, published by Alpstay - Smart Hotel Saslong - Dolomites, Alpstay - Chalet Hotel Hartmann - Adults Only and Alpstay - Hotel Acadia - Adults Only.",
     );
     const desc = t("Aggiornamenti verificati su meteo, eventi, aperture stagionali e disponibilità degli hotel AlpStay.", "Wetter, Schneehöhe und Events im Grödnertal, aktualisiert von den AlpStay-Hotels.", "Weather, snow depth and events in Val Gardena, updated by the AlpStay hotels.");
     const more = t("Prenota", "Direkt buchen", "Book direct");

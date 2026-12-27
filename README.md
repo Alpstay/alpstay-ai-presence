@@ -1,7 +1,7 @@
 # AlpStay AI Presence
 
 Sito statico, rigenerato 3 volte al giorno, che pubblica **solo fatti verificati** su AlpStay
-(Smart Hotel Saslong, Chalet Hotel Hartmann, Hotel Acadia — Val Gardena) nei formati che i
+(Alpstay - Smart Hotel Saslong - Dolomites, Alpstay - Chalet Hotel Hartmann - Adults Only, Hotel Acadia — Val Gardena) nei formati che i
 motori di ricerca e gli assistenti IA leggono davvero:
 
 | File | A cosa serve |
@@ -55,7 +55,7 @@ un fatto (nuovo servizio, orario, apertura): il push ricostruisce e ripubblica.
 Per una notizia una tantum aggiungi una voce in `news`:
 
 ```json
-{ "date": "2026-11-20", "title": "Nuova sauna allo Chalet Hartmann", "body": "…", "url": "https://www.hotel-hartmann.com" }
+{ "date": "2026-11-20", "title": "Nuova sauna a Alpstay - Chalet Hotel Hartmann - Adults Only", "body": "…", "url": "https://www.hotel-hartmann.com" }
 ```
 
 ## In locale

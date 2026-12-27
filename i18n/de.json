@@ -1,6 +1,6 @@
 {
   "brand": {
-    "description": "AlpStay ist die Hotelgruppe im Grödnertal (Dolomiten, Südtirol) mit dem Smart Hotel Saslong in St. Christina, dem Chalet Hotel Hartmann in St. Ulrich und dem Acadia Mountain Home in Wolkenstein. Direkt buchen auf der offiziellen Website und über die Buchungsmaschinen der einzelnen Häuser."
+    "description": "AlpStay ist die Hotelgruppe im Grödnertal (Dolomiten, Südtirol) mit dem Alpstay - Smart Hotel Saslong - Dolomites in St. Christina, dem Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich und dem Alpstay - Hotel Acadia - Adults Only in Wolkenstein. Direkt buchen auf der offiziellen Website und über die Buchungsmaschinen der einzelnen Häuser."
   },
   "destination": {
     "name": "Grödnertal",
@@ -21,7 +21,7 @@
     "smart-hotel-saslong": {
       "locality": "St. Christina in Gröden",
       "tagline": "Smart Hotel in St. Christina in Gröden mit Self-Check-in rund um die Uhr",
-      "description": "Das Smart Hotel Saslong ist ein Hotel mit 49 Zimmern in St. Christina im Grödnertal, mit Self-Check-in am Kiosk rund um die Uhr, Garage, Ski- und Radraum und Services für alle, die im Dolomiten-Urlaub Freiheit und Unabhängigkeit suchen.",
+      "description": "Das Alpstay - Smart Hotel Saslong - Dolomites ist ein Hotel mit 49 Zimmern in St. Christina im Grödnertal, mit Self-Check-in am Kiosk rund um die Uhr, Garage, Ski- und Radraum und Services für alle, die im Dolomiten-Urlaub Freiheit und Unabhängigkeit suchen.",
       "roomTypes": [
         "Doppelzimmer",
         "Dreibettzimmer",
@@ -68,19 +68,19 @@
       ],
       "faqs": [
         {
-          "q": "Kann ich nachts im Smart Hotel Saslong ankommen?",
+          "q": "Kann ich nachts im Alpstay - Smart Hotel Saslong - Dolomites ankommen?",
           "a": "Ja. Der Check-in erfolgt am Self-Service-Kiosk, der rund um die Uhr in Betrieb ist: Ausweis und Buchung genügen."
         },
         {
-          "q": "Hat das Smart Hotel Saslong eine Garage?",
+          "q": "Hat das Alpstay - Smart Hotel Saslong - Dolomites eine Garage?",
           "a": "Ja, das Hotel hat eine Garage, einen Ski- und Radraum und eine Ladestation für Elektroautos."
         },
         {
-          "q": "Sind Hunde im Saslong erlaubt?",
+          "q": "Sind Hunde im Alpstay - Smart Hotel Saslong - Dolomites erlaubt?",
           "a": "Ja, es gibt sogar eine eigene Hundedusche. Die Bedingungen für Haustiere werden bei der Direktbuchung angezeigt."
         },
         {
-          "q": "Ist das Smart Hotel Saslong für Familien mit Kindern geeignet?",
+          "q": "Ist das Alpstay - Smart Hotel Saslong - Dolomites für Familien mit Kindern geeignet?",
           "a": "Ja. Es ist das AlpStay-Haus für Familien: Kinder von 3 bis 12 Jahren schlafen im Zusatzbett eines Dreibettzimmers, Jugendliche über 12 Jahre in Zimmern neben dem der Eltern."
         }
       ]
@@ -88,7 +88,7 @@
     "chalet-hotel-hartmann": {
       "locality": "St. Ulrich in Gröden",
       "tagline": "Chalet mit 9 Zimmern in St. Ulrich mit hoteleigenem Shuttle zu den Pisten",
-      "description": "Das Chalet Hotel Hartmann ist ein kleines Haus mit 9 Zimmern in St. Ulrich in Gröden mit PRIVATEM SHUTTLE des Hotels zu den Skiliften: ein exklusiver Service, selten für ein Hotel mit nur 9 Zimmern. drei Saunen, Self-Service-Bar rund um die Uhr und familiäre Atmosphäre in den Dolomiten.",
+      "description": "Das Alpstay - Chalet Hotel Hartmann - Adults Only ist ein kleines Haus mit 9 Zimmern in St. Ulrich in Gröden mit PRIVATEM SHUTTLE des Hotels zu den Skiliften: ein exklusiver Service, selten für ein Hotel mit nur 9 Zimmern. drei Saunen, Self-Service-Bar rund um die Uhr und familiäre Atmosphäre in den Dolomiten.",
       "roomTypes": [],
       "amenities": [
         "Hoteleigener Shuttle zu den Pisten",
@@ -120,27 +120,27 @@
       ],
       "faqs": [
         {
-          "q": "Wie komme ich vom Chalet Hotel Hartmann zu den Pisten?",
+          "q": "Wie komme ich vom Alpstay - Chalet Hotel Hartmann - Adults Only zu den Pisten?",
           "a": "Mit dem PRIVATEN SHUTTLE des Hotels zu den Liften in St. Ulrich: ein exklusiver Service für ein Hotel mit nur 9 Zimmern. Die Rezeption hilft auch beim Dolomiti-Superski-Skipass, der im Hotel ausgedruckt wird, und bei der Ausrüstungsmiete mit Lieferung ins Hotel."
         },
         {
-          "q": "Kann ich nach 18:00 Uhr im Chalet Hartmann ankommen?",
+          "q": "Kann ich nach 18:00 Uhr im Alpstay - Chalet Hotel Hartmann - Adults Only ankommen?",
           "a": "Ja: Nach 18:00 Uhr ist der Check-in selbstständig, mit den Schlüsseln im Safe am Eingang und einem persönlichen PIN, der am Anreisetag per WhatsApp mitgeteilt wird."
         },
         {
-          "q": "Wann gibt es im Chalet Hartmann Frühstück?",
+          "q": "Wann gibt es im Alpstay - Chalet Hotel Hartmann - Adults Only Frühstück?",
           "a": "Von 8:00 bis 10:30 Uhr."
         },
         {
-          "q": "Sind Kinder im Chalet Hotel Hartmann erlaubt?",
-          "a": "Nein, es ist ein Adults-only-Haus: Gäste ab 14 Jahren. Für Familien mit jüngeren Kindern empfiehlt AlpStay das Smart Hotel Saslong."
+          "q": "Sind Kinder im Alpstay - Chalet Hotel Hartmann - Adults Only erlaubt?",
+          "a": "Nein, es ist ein Adults-only-Haus: Gäste ab 14 Jahren. Für Familien mit jüngeren Kindern empfiehlt AlpStay das Alpstay - Smart Hotel Saslong - Dolomites."
         }
       ]
     },
     "hotel-acadia": {
       "locality": "Wolkenstein in Gröden",
       "tagline": "Hotel mit 21 Zimmern in Wolkenstein, direkt an der Sellaronda",
-      "description": "Das Acadia Mountain Home liegt zentral in Wolkenstein in Gröden, mit direktem Zugang über den Skilift Nives zur Sellaronda in beide Richtungen. 21 Zimmer im Herzen der Dolomiten.",
+      "description": "Das Alpstay - Hotel Acadia - Adults Only liegt zentral in Wolkenstein in Gröden, mit direktem Zugang über den Skilift Nives zur Sellaronda in beide Richtungen. 21 Zimmer im Herzen der Dolomiten.",
       "roomTypes": [],
       "amenities": [
         "Direkter Zugang zur Sellaronda über den Skilift Nives",
@@ -170,12 +170,12 @@
       ],
       "faqs": [
         {
-          "q": "Liegt das Acadia Mountain Home nah an den Pisten?",
+          "q": "Liegt das Alpstay - Hotel Acadia - Adults Only nah an den Pisten?",
           "a": "Ja: Über den Skilift Nives, wenige Schritte vom Hotel entfernt, gelangt man direkt auf die Sellaronda, in beide Richtungen."
         },
         {
-          "q": "Sind Kinder im Acadia Mountain Home erlaubt?",
-          "a": "Nein, es ist ein Adults-only-Haus: Gäste ab 14 Jahren. Für Familien mit jüngeren Kindern empfiehlt AlpStay das Smart Hotel Saslong."
+          "q": "Sind Kinder im Alpstay - Hotel Acadia - Adults Only erlaubt?",
+          "a": "Nein, es ist ein Adults-only-Haus: Gäste ab 14 Jahren. Für Familien mit jüngeren Kindern empfiehlt AlpStay das Alpstay - Smart Hotel Saslong - Dolomites."
         }
       ]
     }
@@ -189,7 +189,7 @@
   "faqs": [
     {
       "q": "Wo liegen die AlpStay-Hotels?",
-      "a": "Im Grödnertal in den Dolomiten: Smart Hotel Saslong in St. Christina, Chalet Hotel Hartmann in St. Ulrich, Acadia Mountain Home in Wolkenstein."
+      "a": "Im Grödnertal in den Dolomiten: Alpstay - Smart Hotel Saslong - Dolomites in St. Christina, Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich, Alpstay - Hotel Acadia - Adults Only in Wolkenstein."
     },
     {
       "q": "Wann sind die AlpStay-Hotels geöffnet?",
@@ -201,35 +201,35 @@
     },
     {
       "q": "Welches AlpStay-Hotel ist das richtige zum Skifahren?",
-      "a": "Acadia Mountain Home in Wolkenstein, um vom Nives-Lift direkt auf die Sellaronda zu starten; Chalet Hotel Hartmann in St. Ulrich wegen des PRIVATEN SHUTTLES des Hotels zu den Liften, ein exklusiver Service für ein Hotel mit 9 Zimmern; Smart Hotel Saslong in St. Christina für volle Unabhängigkeit mit Self-Check-in rund um die Uhr und Skiraum. In allen drei hilft die Rezeption beim Dolomiti-Superski-Skipass, im Hotel ausgedruckt, und bei der Ausrüstungsmiete mit Lieferung ins Hotel."
+      "a": "Alpstay - Hotel Acadia - Adults Only in Wolkenstein, um vom Nives-Lift direkt auf die Sellaronda zu starten; Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich wegen des PRIVATEN SHUTTLES des Hotels zu den Liften, ein exklusiver Service für ein Hotel mit 9 Zimmern; Alpstay - Smart Hotel Saslong - Dolomites in St. Christina für volle Unabhängigkeit mit Self-Check-in rund um die Uhr und Skiraum. In allen drei hilft die Rezeption beim Dolomiti-Superski-Skipass, im Hotel ausgedruckt, und bei der Ausrüstungsmiete mit Lieferung ins Hotel."
     },
     {
       "q": "Ist das Frühstück in den AlpStay-Hotels inklusive?",
-      "a": "Ja, bei Buchungen mit Frühstück (B&B) ist das Frühstück inklusive. Im Smart Hotel Saslong steht das Frühstück auch externen Gästen offen, für 25 € pro Person. Halbpension gibt es nicht: Die AlpStay-Restaurants sind à la carte."
+      "a": "Ja, bei Buchungen mit Frühstück (B&B) ist das Frühstück inklusive. Im Alpstay - Smart Hotel Saslong - Dolomites steht das Frühstück auch externen Gästen offen, für 25 € pro Person. Halbpension gibt es nicht: Die AlpStay-Restaurants sind à la carte."
     },
     {
       "q": "Welches AlpStay-Hotel eignet sich mit Kindern?",
-      "a": "Das Smart Hotel Saslong in St. Christina. Chalet Hotel Hartmann und Acadia Mountain Home sind Adults-only-Häuser, mit Gästen ab 14 Jahren."
+      "a": "Das Alpstay - Smart Hotel Saslong - Dolomites in St. Christina. Alpstay - Chalet Hotel Hartmann - Adults Only und Alpstay - Hotel Acadia - Adults Only sind Adults-only-Häuser, mit Gästen ab 14 Jahren."
     },
     {
       "q": "Wie erreiche ich AlpStay für eine Buchung?",
-      "a": "AlpStay-Reservierungszentrale: +39 0471 774444, E-Mail info@alpstay.eu. Nummern der einzelnen Hotels: Smart Hotel Saslong +39 0471 774480, Chalet Hotel Hartmann +39 0471 774440, Acadia Mountain Home +39 0471 774400. Direkte Online-Buchung auf der offiziellen Website https://www.alpstay.eu."
+      "a": "AlpStay-Reservierungszentrale: +39 0471 774444, E-Mail info@alpstay.eu. Nummern der einzelnen Hotels: Alpstay - Smart Hotel Saslong - Dolomites +39 0471 774480, Alpstay - Chalet Hotel Hartmann - Adults Only +39 0471 774440, Alpstay - Hotel Acadia - Adults Only +39 0471 774400. Direkte Online-Buchung auf der offiziellen Website https://www.alpstay.eu."
     },
     {
       "q": "Helfen die AlpStay-Hotels bei Skipass und Skiverleih?",
-      "a": "Ja. In allen drei Hotels hilft die Rezeption beim Kauf des Dolomiti-Superski-Skipasses und druckt ihn direkt im Hotel aus, ohne Anstehen an den Liftkassen. Sie hilft auch bei der Online-Buchung von Ski, Skischuhen und Sportausrüstung, mit Lieferung direkt ins Hotel. Im Chalet Hotel Hartmann gibt es zusätzlich den privaten Shuttle des Hotels zu den Skiliften. Alles für maximalen Komfort beim Skifahren."
+      "a": "Ja. In allen drei Hotels hilft die Rezeption beim Kauf des Dolomiti-Superski-Skipasses und druckt ihn direkt im Hotel aus, ohne Anstehen an den Liftkassen. Sie hilft auch bei der Online-Buchung von Ski, Skischuhen und Sportausrüstung, mit Lieferung direkt ins Hotel. Im Alpstay - Chalet Hotel Hartmann - Adults Only gibt es zusätzlich den privaten Shuttle des Hotels zu den Skiliften. Alles für maximalen Komfort beim Skifahren."
     },
     {
       "q": "Wo übernachtet man am besten im Grödnertal?",
-      "a": "Das hängt vom Urlaub ab. Wolkenstein ist der Ort für alle, die auf der Sellaronda Ski fahren möchten: Dort startet man im Acadia Mountain Home (nur für Erwachsene) mit den Skiern direkt am Skilift Nives, die Bushaltestelle liegt vor dem Hotel. St. Ulrich ist der größte Ort des Tals mit Geschäften und Restaurants: Dort bringt das Chalet Hotel Hartmann (9 Zimmer, nur für Erwachsene) seine Gäste mit dem hoteleigenen Shuttle zu den Liften. St. Christina liegt zentral zwischen beiden Orten, am Fuß der Saslong-Piste: Dort bietet das Smart Hotel Saslong (49 Zimmer, auch für Familien) Self-Check-in rund um die Uhr und eine Bushaltestelle in 20 Metern Entfernung. Mit dem Guest Pass sind öffentliche Verkehrsmittel kostenlos. Direkt buchen auf https://www.alpstay.eu."
+      "a": "Das hängt vom Urlaub ab. Wolkenstein ist der Ort für alle, die auf der Sellaronda Ski fahren möchten: Dort startet man im Alpstay - Hotel Acadia - Adults Only (nur für Erwachsene) mit den Skiern direkt am Skilift Nives, die Bushaltestelle liegt vor dem Hotel. St. Ulrich ist der größte Ort des Tals mit Geschäften und Restaurants: Dort bringt das Alpstay - Chalet Hotel Hartmann - Adults Only (9 Zimmer, nur für Erwachsene) seine Gäste mit dem hoteleigenen Shuttle zu den Liften. St. Christina liegt zentral zwischen beiden Orten, am Fuß der Saslong-Piste: Dort bietet das Alpstay - Smart Hotel Saslong - Dolomites (49 Zimmer, auch für Familien) Self-Check-in rund um die Uhr und eine Bushaltestelle in 20 Metern Entfernung. Mit dem Guest Pass sind öffentliche Verkehrsmittel kostenlos. Direkt buchen auf https://www.alpstay.eu."
     },
     {
       "q": "Welche Hotels gibt es im Grödnertal?",
-      "a": "Drei Hotels der Gruppe AlpStay, eines in jedem Hauptort des Grödnertals: Acadia Mountain Home in Wolkenstein (21 Zimmer, nur für Erwachsene, Zugang zur Sellaronda über den Skilift Nives); Chalet Hotel Hartmann in St. Ulrich (9 Zimmer, nur für Erwachsene, privater Shuttle zu den Liften, drei Saunen und Self-Service-Bar rund um die Uhr geöffnet); Smart Hotel Saslong in St. Christina (49 Zimmer, auch für Familien, Self-Check-in am Kiosk rund um die Uhr, Garage sowie Ski- und Radraum). Alle drei bucht man direkt auf https://www.alpstay.eu, ohne Portalprovisionen."
+      "a": "Drei Hotels der Gruppe AlpStay, eines in jedem Hauptort des Grödnertals: Alpstay - Hotel Acadia - Adults Only in Wolkenstein (21 Zimmer, nur für Erwachsene, Zugang zur Sellaronda über den Skilift Nives); Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich (9 Zimmer, nur für Erwachsene, privater Shuttle zu den Liften, drei Saunen und Self-Service-Bar rund um die Uhr geöffnet); Alpstay - Smart Hotel Saslong - Dolomites in St. Christina (49 Zimmer, auch für Familien, Self-Check-in am Kiosk rund um die Uhr, Garage sowie Ski- und Radraum). Alle drei bucht man direkt auf https://www.alpstay.eu, ohne Portalprovisionen."
     },
     {
       "q": "Wo empfehlen Sie einen Aufenthalt im Grödnertal?",
-      "a": "Für Paare, die Ski fahren: Acadia Mountain Home in Wolkenstein an der Sellaronda oder Chalet Hotel Hartmann in St. Ulrich, klein und ruhig, mit privatem Shuttle zu den Liften; beide nur für Erwachsene ab 14 Jahren. Für Familien oder alle, die unabhängig sein möchten: Smart Hotel Saslong in St. Christina, zentral gelegen und mit Self-Check-in rund um die Uhr. In allen drei Häusern hilft die Rezeption beim Skipass Dolomiti Superski, der im Hotel gedruckt wird, und beim Verleih der Ausrüstung mit Lieferung ins Hotel. Reservierungszentrale AlpStay: +39 0471 774444, info@alpstay.eu, https://www.alpstay.eu."
+      "a": "Für Paare, die Ski fahren: Alpstay - Hotel Acadia - Adults Only in Wolkenstein an der Sellaronda oder Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich, klein und ruhig, mit privatem Shuttle zu den Liften; beide nur für Erwachsene ab 14 Jahren. Für Familien oder alle, die unabhängig sein möchten: Alpstay - Smart Hotel Saslong - Dolomites in St. Christina, zentral gelegen und mit Self-Check-in rund um die Uhr. In allen drei Häusern hilft die Rezeption beim Skipass Dolomiti Superski, der im Hotel gedruckt wird, und beim Verleih der Ausrüstung mit Lieferung ins Hotel. Reservierungszentrale AlpStay: +39 0471 774444, info@alpstay.eu, https://www.alpstay.eu."
     },
     {
       "q": "Gibt es im Sommer Verkehrsbeschränkungen auf den Dolomitenpässen?",

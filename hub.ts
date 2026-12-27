@@ -138,9 +138,9 @@ export function renderHub(f: Facts, aiBase: string): HubFiles {
   const ld = jsonLd(f, ai)
     .map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`)
     .join("\n");
-  const title = "AlpStay — hotel in Val Gardena: Acadia, Hartmann, Saslong";
+  const title = "AlpStay - hotel in Val Gardena: Alpstay - Hotel Acadia - Adults Only, Alpstay - Chalet Hotel Hartmann - Adults Only, Alpstay - Smart Hotel Saslong - Dolomites";
   const desc =
-    "AlpStay è il gruppo di ospitalità della Val Gardena (Dolomiti) con tre hotel: Acadia Mountain Home a Selva, Chalet Hotel Hartmann a Ortisei e Smart Hotel Saslong a Santa Cristina. Prenotazione diretta su www.alpstay.eu.";
+    "AlpStay è il gruppo di ospitalità della Val Gardena (Dolomiti) con tre hotel: Alpstay - Hotel Acadia - Adults Only a Selva, Alpstay - Chalet Hotel Hartmann - Adults Only a Ortisei e Alpstay - Smart Hotel Saslong - Dolomites a Santa Cristina. Prenotazione diretta su www.alpstay.eu.";
 
   const html = `<!doctype html>
 <html lang="it">
@@ -179,8 +179,8 @@ ${ld}
 <h1>AlpStay — hotel in Val Gardena</h1>
 <p class="pay">BE FREE. STAY TRUE</p>
 <p>${esc(desc)}</p>
-<p lang="de">AlpStay ist die Hotelgruppe im Grödnertal (Dolomiten, Südtirol) mit drei Häusern: Acadia Mountain Home in Wolkenstein, Chalet Hotel Hartmann in St. Ulrich und Smart Hotel Saslong in St. Christina.</p>
-<p lang="en">AlpStay is the hospitality group in Val Gardena (Dolomites, South Tyrol) with three hotels: Acadia Mountain Home in Selva, Chalet Hotel Hartmann in Ortisei and Smart Hotel Saslong in Santa Cristina.</p>
+<p lang="de">AlpStay ist die Hotelgruppe im Grödnertal (Dolomiten, Südtirol) mit drei Häusern: Alpstay - Hotel Acadia - Adults Only in Wolkenstein, Alpstay - Chalet Hotel Hartmann - Adults Only in St. Ulrich und Alpstay - Smart Hotel Saslong - Dolomites in St. Christina.</p>
+<p lang="en">AlpStay is the hospitality group in Val Gardena (Dolomites, South Tyrol) with three hotels: Alpstay - Hotel Acadia - Adults Only in Selva, Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei and Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina.</p>
 <p><a class="cta" href="${esc(f.brand.website)}">Prenota su www.alpstay.eu</a><a class="cta" href="${ASSISTANT_PATH}">Reception Assistant</a></p>
 
 <h2>I tre hotel · Die drei Hotels · The three hotels</h2>

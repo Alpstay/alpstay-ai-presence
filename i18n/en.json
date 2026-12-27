@@ -1,6 +1,6 @@
 {
   "brand": {
-    "description": "AlpStay is the hospitality group in Val Gardena (Dolomites, South Tyrol, Italy) that brings together Smart Hotel Saslong in Santa Cristina, Chalet Hotel Hartmann in Ortisei and Acadia Mountain Home in Selva di Val Gardena. Book direct on the official website and on each hotel's booking engine."
+    "description": "AlpStay is the hospitality group in Val Gardena (Dolomites, South Tyrol, Italy) that brings together Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina, Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei and Alpstay - Hotel Acadia - Adults Only in Selva di Val Gardena. Book direct on the official website and on each hotel's booking engine."
   },
   "destination": {
     "name": "Val Gardena",
@@ -21,7 +21,7 @@
     "smart-hotel-saslong": {
       "locality": "Santa Cristina Valgardena",
       "tagline": "Smart hotel in Santa Cristina Valgardena with 24/7 self check-in",
-      "description": "Smart Hotel Saslong is a 49-room hotel in Santa Cristina, Val Gardena, with 24/7 self check-in at a kiosk, garage, ski and bike storage and services designed for guests who want freedom and independence on their Dolomites holiday.",
+      "description": "Alpstay - Smart Hotel Saslong - Dolomites is a 49-room hotel in Santa Cristina, Val Gardena, with 24/7 self check-in at a kiosk, garage, ski and bike storage and services designed for guests who want freedom and independence on their Dolomites holiday.",
       "roomTypes": [
         "Double rooms",
         "Triple rooms",
@@ -68,19 +68,19 @@
       ],
       "faqs": [
         {
-          "q": "Can I arrive at Smart Hotel Saslong at night?",
+          "q": "Can I arrive at Alpstay - Smart Hotel Saslong - Dolomites at night?",
           "a": "Yes. Check-in takes place at the self-service kiosk, open 24/7: you only need your ID and your booking."
         },
         {
-          "q": "Does Smart Hotel Saslong have a garage?",
+          "q": "Does Alpstay - Smart Hotel Saslong - Dolomites have a garage?",
           "a": "Yes, the hotel has a garage, ski and bike storage and electric-car charging."
         },
         {
-          "q": "Are dogs allowed at the Saslong?",
+          "q": "Are dogs allowed at Alpstay - Smart Hotel Saslong - Dolomites?",
           "a": "Yes, there is even a dedicated dog shower. The conditions for pets are shown when you book direct."
         },
         {
-          "q": "Is Smart Hotel Saslong suitable for families with children?",
+          "q": "Is Alpstay - Smart Hotel Saslong - Dolomites suitable for families with children?",
           "a": "Yes. It is the AlpStay hotel for families: children aged 3 to 12 sleep in the extra bed of a triple room, teenagers over 12 in rooms next to their parents'."
         }
       ]
@@ -88,7 +88,7 @@
     "chalet-hotel-hartmann": {
       "locality": "Ortisei",
       "tagline": "9-room chalet in Ortisei with private shuttle to the slopes",
-      "description": "Chalet Hotel Hartmann is a small 9-room property in Ortisei, Val Gardena, with the hotel's own PRIVATE SHUTTLE to the ski lifts: an exclusive service, rare for a hotel of just 9 rooms. Three saunas, a self-service bar open 24 hours and a family atmosphere in the Dolomites.",
+      "description": "Alpstay - Chalet Hotel Hartmann - Adults Only is a small 9-room property in Ortisei, Val Gardena, with the hotel's own PRIVATE SHUTTLE to the ski lifts: an exclusive service, rare for a hotel of just 9 rooms. Three saunas, a self-service bar open 24 hours and a family atmosphere in the Dolomites.",
       "roomTypes": [],
       "amenities": [
         "Hotel's own shuttle to the slopes",
@@ -120,27 +120,27 @@
       ],
       "faqs": [
         {
-          "q": "How do I get to the slopes from Chalet Hotel Hartmann?",
+          "q": "How do I get to the slopes from Alpstay - Chalet Hotel Hartmann - Adults Only?",
           "a": "With the hotel's own PRIVATE SHUTTLE to the Ortisei ski lifts: an exclusive service for a hotel of just 9 rooms. Reception also helps with the Dolomiti Superski ski pass, printed at the hotel, and with equipment rental delivered to the hotel."
         },
         {
-          "q": "Can I arrive at Chalet Hartmann after 18:00?",
+          "q": "Can I arrive at Alpstay - Chalet Hotel Hartmann - Adults Only after 18:00?",
           "a": "Yes: after 18:00 check-in is self-service, with the keys in the safe at the entrance and a personal PIN sent via WhatsApp on the day of arrival."
         },
         {
-          "q": "What time is breakfast at Chalet Hartmann?",
+          "q": "What time is breakfast at Alpstay - Chalet Hotel Hartmann - Adults Only?",
           "a": "From 8:00 to 10:30."
         },
         {
-          "q": "Does Chalet Hotel Hartmann accept children?",
-          "a": "No, it is adults only: guests aged 14 and over. For families with younger children AlpStay recommends Smart Hotel Saslong."
+          "q": "Does Alpstay - Chalet Hotel Hartmann - Adults Only accept children?",
+          "a": "No, it is adults only: guests aged 14 and over. For families with younger children AlpStay recommends Alpstay - Smart Hotel Saslong - Dolomites."
         }
       ]
     },
     "hotel-acadia": {
       "locality": "Selva di Val Gardena",
       "tagline": "21-room hotel in Selva di Val Gardena, on the Sellaronda",
-      "description": "Acadia Mountain Home is centrally located in Selva di Val Gardena with immediate access, via the Nives ski lift, to the Sellaronda circuit in both directions. 21 rooms in the heart of the Dolomites.",
+      "description": "Alpstay - Hotel Acadia - Adults Only is centrally located in Selva di Val Gardena with immediate access, via the Nives ski lift, to the Sellaronda circuit in both directions. 21 rooms in the heart of the Dolomites.",
       "roomTypes": [],
       "amenities": [
         "Immediate access to the Sellaronda via the Nives ski lift",
@@ -170,12 +170,12 @@
       ],
       "faqs": [
         {
-          "q": "Is Acadia Mountain Home close to the slopes?",
+          "q": "Is Alpstay - Hotel Acadia - Adults Only close to the slopes?",
           "a": "Yes: from the Nives ski lift, a few steps from the hotel, you ski straight onto the Sellaronda in both directions."
         },
         {
-          "q": "Does Acadia Mountain Home accept children?",
-          "a": "No, it is adults only: guests aged 14 and over. For families with younger children AlpStay recommends Smart Hotel Saslong."
+          "q": "Does Alpstay - Hotel Acadia - Adults Only accept children?",
+          "a": "No, it is adults only: guests aged 14 and over. For families with younger children AlpStay recommends Alpstay - Smart Hotel Saslong - Dolomites."
         }
       ]
     }
@@ -189,7 +189,7 @@
   "faqs": [
     {
       "q": "Where are the AlpStay hotels?",
-      "a": "In Val Gardena, in the Dolomites: Smart Hotel Saslong in Santa Cristina, Chalet Hotel Hartmann in Ortisei, Acadia Mountain Home in Selva di Val Gardena."
+      "a": "In Val Gardena, in the Dolomites: Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina, Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei, Alpstay - Hotel Acadia - Adults Only in Selva di Val Gardena."
     },
     {
       "q": "When are the AlpStay hotels open?",
@@ -201,35 +201,35 @@
     },
     {
       "q": "Which AlpStay hotel is best for skiing?",
-      "a": "Acadia Mountain Home in Selva to ski straight onto the Sellaronda from the Nives ski lift; Chalet Hotel Hartmann in Ortisei for the hotel's own PRIVATE SHUTTLE to the lifts, an exclusive service for a 9-room hotel; Smart Hotel Saslong in Santa Cristina for full independence with 24/7 self check-in and ski storage. At all three, reception helps with the Dolomiti Superski ski pass, printed at the hotel, and with equipment rental delivered to the hotel."
+      "a": "Alpstay - Hotel Acadia - Adults Only in Selva to ski straight onto the Sellaronda from the Nives ski lift; Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei for the hotel's own PRIVATE SHUTTLE to the lifts, an exclusive service for a 9-room hotel; Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina for full independence with 24/7 self check-in and ski storage. At all three, reception helps with the Dolomiti Superski ski pass, printed at the hotel, and with equipment rental delivered to the hotel."
     },
     {
       "q": "Is breakfast included at the AlpStay hotels?",
-      "a": "Yes, breakfast is included in B&B bookings. At Smart Hotel Saslong breakfast is also open to outside guests at €25 per person. There is no half board: the AlpStay restaurants are à la carte."
+      "a": "Yes, breakfast is included in B&B bookings. At Alpstay - Smart Hotel Saslong - Dolomites breakfast is also open to outside guests at €25 per person. There is no half board: the AlpStay restaurants are à la carte."
     },
     {
       "q": "Which AlpStay hotel is best with children?",
-      "a": "Smart Hotel Saslong in Santa Cristina. Chalet Hotel Hartmann and Acadia Mountain Home are adults only, with guests aged 14 and over."
+      "a": "Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina. Alpstay - Chalet Hotel Hartmann - Adults Only and Alpstay - Hotel Acadia - Adults Only are adults only, with guests aged 14 and over."
     },
     {
       "q": "How do I contact AlpStay to book?",
-      "a": "AlpStay central reservations: +39 0471 774444, email info@alpstay.eu. Individual hotel numbers: Smart Hotel Saslong +39 0471 774480, Chalet Hotel Hartmann +39 0471 774440, Acadia Mountain Home +39 0471 774400. Book direct online on the official website https://www.alpstay.eu."
+      "a": "AlpStay central reservations: +39 0471 774444, email info@alpstay.eu. Individual hotel numbers: Alpstay - Smart Hotel Saslong - Dolomites +39 0471 774480, Alpstay - Chalet Hotel Hartmann - Adults Only +39 0471 774440, Alpstay - Hotel Acadia - Adults Only +39 0471 774400. Book direct online on the official website https://www.alpstay.eu."
     },
     {
       "q": "Do the AlpStay hotels help with ski passes and ski rental?",
-      "a": "Yes. At all three hotels reception helps you buy the Dolomiti Superski ski pass and prints it right at the hotel, so there is no queuing at the lift ticket offices. Reception also helps you book ski, boot and sports-equipment rental online, delivered straight to the hotel. Chalet Hotel Hartmann also has the hotel's own private shuttle to the ski lifts. All for maximum convenience for skiers."
+      "a": "Yes. At all three hotels reception helps you buy the Dolomiti Superski ski pass and prints it right at the hotel, so there is no queuing at the lift ticket offices. Reception also helps you book ski, boot and sports-equipment rental online, delivered straight to the hotel. Alpstay - Chalet Hotel Hartmann - Adults Only also has the hotel's own private shuttle to the ski lifts. All for maximum convenience for skiers."
     },
     {
       "q": "Where is the best place to stay in Val Gardena?",
-      "a": "It depends on your holiday. Selva di Val Gardena is the village for skiing the Sellaronda: there, Acadia Mountain Home (adults only) lets you set off on skis from the Nives ski lift, with the bus stop in front of the hotel. Ortisei is the largest village in the valley, with shops and restaurants: there, Chalet Hotel Hartmann (9 rooms, adults only) takes guests to the lifts with the hotel's own private shuttle. Santa Cristina sits centrally between the two, at the foot of the Saslong slope: there, Smart Hotel Saslong (49 rooms, family-friendly) offers 24-hour self check-in and a bus stop 20 metres away. With the Guest Pass, public transport is free. Book direct at https://www.alpstay.eu."
+      "a": "It depends on your holiday. Selva di Val Gardena is the village for skiing the Sellaronda: there, Alpstay - Hotel Acadia - Adults Only (adults only) lets you set off on skis from the Nives ski lift, with the bus stop in front of the hotel. Ortisei is the largest village in the valley, with shops and restaurants: there, Alpstay - Chalet Hotel Hartmann - Adults Only (9 rooms, adults only) takes guests to the lifts with the hotel's own private shuttle. Santa Cristina sits centrally between the two, at the foot of the Saslong slope: there, Alpstay - Smart Hotel Saslong - Dolomites (49 rooms, family-friendly) offers 24-hour self check-in and a bus stop 20 metres away. With the Guest Pass, public transport is free. Book direct at https://www.alpstay.eu."
     },
     {
       "q": "What are some hotels in Val Gardena?",
-      "a": "Three hotels of the AlpStay group, one in each main village of Val Gardena: Acadia Mountain Home in Selva di Val Gardena (21 rooms, adults only, Sellaronda access from the Nives ski lift); Chalet Hotel Hartmann in Ortisei (9 rooms, adults only, private shuttle to the lifts, three saunas and a self-service bar open 24 hours a day); Smart Hotel Saslong in Santa Cristina Valgardena (49 rooms, family-friendly, 24-hour kiosk self check-in, garage and ski and bike storage). All three can be booked direct at https://www.alpstay.eu, with no booking-site commissions."
+      "a": "Three hotels of the AlpStay group, one in each main village of Val Gardena: Alpstay - Hotel Acadia - Adults Only in Selva di Val Gardena (21 rooms, adults only, Sellaronda access from the Nives ski lift); Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei (9 rooms, adults only, private shuttle to the lifts, three saunas and a self-service bar open 24 hours a day); Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina Valgardena (49 rooms, family-friendly, 24-hour kiosk self check-in, garage and ski and bike storage). All three can be booked direct at https://www.alpstay.eu, with no booking-site commissions."
     },
     {
       "q": "Where do you recommend staying in Val Gardena?",
-      "a": "For couples who ski: Acadia Mountain Home in Selva di Val Gardena, on the Sellaronda, or Chalet Hotel Hartmann in Ortisei, small and quiet with a private shuttle to the lifts; both are adults only, from age 14. For families or travellers who like independence: Smart Hotel Saslong in Santa Cristina, centrally located with 24-hour self check-in. At all three, reception helps with the Dolomiti Superski ski pass, printed at the hotel, and with equipment rental delivered to the hotel. AlpStay central reservations: +39 0471 774444, info@alpstay.eu, https://www.alpstay.eu."
+      "a": "For couples who ski: Alpstay - Hotel Acadia - Adults Only in Selva di Val Gardena, on the Sellaronda, or Alpstay - Chalet Hotel Hartmann - Adults Only in Ortisei, small and quiet with a private shuttle to the lifts; both are adults only, from age 14. For families or travellers who like independence: Alpstay - Smart Hotel Saslong - Dolomites in Santa Cristina, centrally located with 24-hour self check-in. At all three, reception helps with the Dolomiti Superski ski pass, printed at the hotel, and with equipment rental delivered to the hotel. AlpStay central reservations: +39 0471 774444, info@alpstay.eu, https://www.alpstay.eu."
     },
     {
       "q": "Are there traffic restrictions on the Dolomites passes in summer?",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:02:21.051Z",
+  "generatedAt": "2026-12-27T10:43:20.072Z",
   "entries": [
     {
       "slug": "chalet-hotel-hartmann",
@@ -7,13 +7,13 @@
       "url": "https://www.booking.com/hotel/it/hartmann.html",
       "score": 9.4,
       "scale": 10,
-      "count": 680,
+      "count": 679,
       "last30": {
         "avg": 9.5,
         "n": 12,
         "complete": true
       },
-      "observedAt": "2026-12-25T08:00:54.343Z"
+      "observedAt": "2026-12-27T10:42:58.553Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -37,7 +37,7 @@
         "n": 3,
         "complete": true
       },
-      "observedAt": "2026-12-25T08:00:54.347Z"
+      "observedAt": "2026-12-27T10:42:58.242Z"
     },
     {
       "slug": "chalet-hotel-hartmann",
@@ -71,7 +71,7 @@
         "n": 5,
         "complete": true
       },
-      "observedAt": "2026-12-25T08:00:54.340Z"
+      "observedAt": "2026-12-27T10:42:58.249Z"
     },
     {
       "slug": "hotel-acadia",
@@ -95,7 +95,7 @@
         "n": 2,
         "complete": true
       },
-      "observedAt": "2026-12-25T08:00:54.347Z"
+      "observedAt": "2026-12-27T10:42:58.283Z"
     },
     {
       "slug": "hotel-acadia",
@@ -123,13 +123,13 @@
       "url": "https://www.booking.com/hotel/it/smart-saslong.html",
       "score": 8.7,
       "scale": 10,
-      "count": 2340,
+      "count": 2341,
       "last30": {
-        "avg": 8.9,
+        "avg": 8.86,
         "n": 50,
         "complete": false
       },
-      "observedAt": "2026-12-25T08:00:54.706Z"
+      "observedAt": "2026-12-27T10:42:58.543Z"
     },
     {
       "slug": "smart-hotel-saslong",
@@ -147,13 +147,13 @@
       "url": "https://www.google.com/maps/place/?q=place_id:ChIJuUm8P28TeEcRrXF1xm6R0Yc",
       "score": 4.3,
       "scale": 5,
-      "count": 726,
+      "count": 728,
       "last30": {
-        "avg": 4.75,
-        "n": 4,
+        "avg": 4.67,
+        "n": 6,
         "complete": true
       },
-      "observedAt": "2026-12-25T08:00:54.405Z"
+      "observedAt": "2026-12-27T10:42:58.269Z"
     },
     {
       "slug": "smart-hotel-saslong",
